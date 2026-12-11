@@ -1,0 +1,40 @@
+{
+  "_id": "7ivS72NaKr4Kj2AE",
+  "name": "Gravebound Bulwark",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/gravebound-bulwark.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 10 ranks, Grave Retinue",
+    "active": true,
+    "description": "<p>CLASS UNDEAD LIEGE</p>\n<p>Your authority reinforces the dead as surely as necromantic sinew.<br>Undead Minions you control gain a +1-circumstance bonus to DB and saving throws while they are within 30 feet of you and can perceive you.<br>A Minion gains no benefit while you are Unconscious or otherwise unable to issue commands.</p>\n<p>Prerequisites Religion 10 ranks, Grave Retinue</p>\n<p>Works automatically: your undead Minions within 30 feet get +1 circumstance to DB and saves, off while you cannot command.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!7ivS72NaKr4Kj2AE"
+}

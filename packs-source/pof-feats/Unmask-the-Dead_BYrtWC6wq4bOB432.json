@@ -1,0 +1,40 @@
+{
+  "_id": "BYrtWC6wq4bOB432",
+  "name": "Unmask the Dead",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/unmask-dead.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Level 10, Grave Sense, Perception 8 ranks",
+    "active": true,
+    "description": "<p>CONCENTRATE INVESTIGATION UNDEAD HUNTER</p>\n<p>Disguises, false flesh and careful deception cannot wholly conceal the presence of death. You have learned to sharpen your Grave Sense until its warnings reveal something more precise.<br>Action 1 AP; Requirements Your Grave Sense indicates the presence of an Undead creature within 30 feet.<br>You concentrate upon the disturbance and attempt a Search (Perception) check against the Stealth or Deception DC of an Undead creature responsible for that disturbance.<br>Critical You determine the creature’s exact location and recognise its nature as Undead. If the creature is hidden or invisible, it remains hidden or invisible, but you know which space it occupies.<br>Success You determine the direction of the creature and its approximate position within a 10-foot area.<br>Partial You determine the direction of the creature but cannot establish its location.<br>Failure You gain no additional information beyond that provided by Grave Sense.<br>Unmask the Dead does not penetrate solid barriers that block Grave Sense, automatically reveal invisible creatures or allow you to target a creature you cannot otherwise perceive.</p>\n<p>Prerequisites Undead Hunter, Level 10, Grave Sense, Perception 8 ranks</p>\n<p>Use (1 AP): your Search (Perception) is rolled; the GM is whispered each undead within 30 feet with its DC and the degree you reached, and tells you what you learn.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Investigation, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!BYrtWC6wq4bOB432"
+}

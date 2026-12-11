@@ -1,0 +1,60 @@
+{
+  "_id": "EOWXPnHnJVvhb7wr",
+  "name": "Unhallowed Pursuit",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/unhallowed-pursuit.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Survival 5 ranks",
+    "active": true,
+    "description": "<p>INVESTIGATION UNDEAD HUNTER</p>\n<p>The dead may leave no footprints, but their passage disturbs the living world. With patience and experience, you can follow the signs of death where ordinary trackers find nothing.<br>You gain a +2-circumstance bonus to Survival checks made to Track Undead creatures.<br>When tracking an Undead creature, you may use evidence of its passage that ordinary trackers might overlook, including disturbed burial dust, displaced grave soil, unnatural decay or other physical traces associated with undeath.<br>You may also attempt to track corporeal Undead across hard surfaces that would ordinarily provide insufficient tracks, provided some physical evidence remains.<br>This feat does not allow you to follow incorporeal creatures without evidence of their passage, detect invisible creatures automatically or track creatures across planar boundaries.</p>\n<p>Prerequisites Undead Hunter, Survival 5 ranks</p>\n<p>+2 circumstance is offered on Survival checks to Track undead. The unusual trails are the GM's to allow.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Investigation, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 2,
+          "type": "circumstance",
+          "label": "Unhallowed Pursuit",
+          "scope": "Survival checks to Track Undead creatures",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "survival"
+            ],
+            "actions": [
+              "track"
+            ]
+          }
+        }
+      ],
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

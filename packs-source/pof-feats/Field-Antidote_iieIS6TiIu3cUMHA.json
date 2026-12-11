@@ -1,0 +1,40 @@
+{
+  "_id": "iieIS6TiIu3cUMHA",
+  "name": "Field Antidote",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/field-antidote.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 6 ranks",
+    "active": true,
+    "description": "<p>MEDIC</p>\n<p>You have learned to fight poison with seconds rather than minutes.<br>Action 3 AP<br>Requirements You are adjacent to a poisoned creature and have healer’s tools or other appropriate medical equipment.<br>You may attempt Treat Toxin in a single round instead of spending 1 minute. Increase the Difficulty of the Medicine check by one step.<br>On a Critical result, in addition to the normal benefit, the target may immediately attempt a new saving throw against the poison with a +2-circumstance bonus.</p>\n<p>Prerequisites Medicine 6 ranks</p>\n<p>Use (3 AP; target the adjacent poisoned creature): Treat Toxin in one round against the poison's DC one step harder (+2); a Critical brings a new save at once with +2 circumstance.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Medic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!iieIS6TiIu3cUMHA"
+}

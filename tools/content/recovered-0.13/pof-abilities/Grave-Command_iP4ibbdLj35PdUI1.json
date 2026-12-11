@@ -1,0 +1,28 @@
+{
+  "_id": "iP4ibbdLj35PdUI1",
+  "name": "Grave Command",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/grave-command.svg",
+  "type": "ability",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Liege archetype",
+    "active": true,
+    "description": "<p>CONCENTRATE FOCUS SOUL</p>\n<p>Action 2 AP<br>Range 30 feet; Targets 1 undead creature whose level is no greater than your level -2<br>Saving Throw Level-based Will; Duration varies<br>You impose your will upon an undead creature, forcing grave-instinct and necromantic compulsion into obedience. If the target is already controlled by another creature, it treats the result of its saving throw as one degree higher.<br>Critical The creature is unaffected and becomes temporarily immune to your Grave Command for 10 minutes.<br>Success The creature is Stunned 1.<br>Partial The creature gains the Minion trait and is controlled by you until the end of your next turn.<br>Failure The creature gains the Minion trait and is controlled by you for 1 minute.<br>Fumble The creature gains the Minion trait and is controlled by you for 10 minutes.</p>\n<p>Use (2 AP, Focus): targets within 30 feet are checked (undead, level ≤ yours − 2, not immune), each rolls Will against your Level DC, and the degree lands — immunity, Stunned 1, or a Minion recorded against your Control Levels for its duration. Also from this Use: Command an undead Minion (1 AP; Lord of the Dead's free one) and Release.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Focus, Soul"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

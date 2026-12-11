@@ -1,0 +1,39 @@
+{
+  "_id": "T2wTVvBQnEzoGacm",
+  "name": "No Escape from Dawn",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/no-escape.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Level 15, Religion 15 ranks, Death-Pattern Reader",
+    "active": true,
+    "description": "<p>ATTACK FOCUS UNDEAD HUNTER WARDING</p>\n<p>The most dangerous undead are seldom defeated by ordinary violence. They vanish into mist, slip through stone or retreat through supernatural passages. You have learned to strike at the power that permits such escapes.<br>Action 2 AP<br>Make a melee or ranged Strike against an Undead creature.<br>If the Strike hits, the target must attempt a Fortitude saving throw against your Level DC.<br>Critical The target is unaffected.<br>Success The target is unaffected.<br>Partial The target cannot teleport until the beginning of your next turn.<br>Failure Until the end of its next turn, the target cannot teleport, change between corporeal and incorporeal states, or move through solid objects using a supernatural ability.<br>Fumble As Failure, but the effect lasts for 1 minute. The target may attempt another Fortitude saving throw at the end of each of its turns, ending the effect on a Success or better.<br>This feat does not force an already incorporeal creature to become corporeal, suppress its existing damage resistances or prevent ordinary movement.<br>Effects that transport the creature without requiring it to activate an ability itself are not prevented unless the GM determines that the suppressed ability is essential to that transportation.</p>\n<p>Prerequisites Undead Hunter, Level 15, Religion 15 ranks, Death-Pattern Reader</p>\n<p>Use (2 AP, Focus; target an undead): your Strike through the core; a hit makes it save (Fortitude, Level DC) or lose its teleport (Partial) and phasing (Failure); a Fumble lasts a minute with a save at the end of each of its turns. Its teleport spells are refused while it holds.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Focus, Warding, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "A3T5xJROCA6BoOAz",
+  "name": "Necromantic Oath",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/necromantic-oath.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "",
+    "area": "20-foot cone",
+    "targets": "",
+    "duration": "",
+    "defence": "Basic Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Requires a melee weapon in hand. Damage is applied per creature once the saves are rolled."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the base damage inflicted by 1 (max +5)",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 5
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Undead Hunter",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation",
+    "description": "ATTACK INVOCATION SAVE UNDEAD HUNTER\nUndead Hunter Specialist Spell\nCast 2 AP (somatic, verbal)\nArea 20-foot cone\nSaving Throw Basic Fortitude\n\nBrandishing your weapon and shouting a prayer to the gods, you unleash a blast of destructive energy. You must be wielding a melee weapon, and you perform this spell’s somatic component by swinging the weapon in a downward arc. You deal normal melee damage for your weapon, including all appropriate bonuses, penalties, modifiers, and properties, to each creature in the spell’s area; they must each attempt a basic Fortitude save. The damage inflicted by this spell is essence and only affects undead creatures.\n\nWarping Options:\n+2 PP: increase the base damage inflicted by 1 (max +5).\n\nPillars of Faith, Chapter 10. Each undead in the cone takes your melee weapon's damage as essence on its basic Fortitude save (rolled through the core's weapon damage); anything else is unaffected."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookChapter": 10,
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "YHgtqxW7Gy8Gy9bZ",
+  "name": "Grace Unbound",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/grace-unbound.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Intercessor's Hand, Level 14, Wis +4",
+    "active": true,
+    "description": "<p>BLESSED FOCUS</p>\n<p>Your divine connection deepens, allowing you to erase the most debilitating afflictions with a single act of compassion.<br>Action R; Trigger An ally within 30 feet gains one of the following conditions: Blinded, Deafened, Fatigued, Slowed or Stunned.<br>You call on your divine connection to attempt to counter the triggering condition using your Specialist spell casting bonus.<br>You must be aware that the target has suffered the condition to use this ability.</p>\n<p>Prerequisites Intercessor's Hand, Level 14, Wisdom +4</p>\n<p>Offered as the Reaction (Focus) when an ally within 30 feet gains Blinded, Deafened, Fatigued, Slowed or Stunned: your Specialist casting bonus is rolled to counter it and the GM ends the condition on a success. (Absent from V1.2; built from the insertion document.)</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!YHgtqxW7Gy8Gy9bZ"
+}

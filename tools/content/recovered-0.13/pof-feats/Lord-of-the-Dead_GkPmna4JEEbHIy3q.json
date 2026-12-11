@@ -1,0 +1,39 @@
+{
+  "_id": "GkPmna4JEEbHIy3q",
+  "name": "Lord of the Dead",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/lord-of-the-dead.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 16 ranks, Absolute Dominion, Grave Retinue",
+    "active": true,
+    "description": "<p>UNDEAD LIEGE</p>\n<p>At your height, obedience is no longer requested. It is the condition of undeath around you.<br>Once per round, the first time you use the normal Command action to command a single undead Minion, that Command costs 0 AP instead of 1 AP.<br>You cannot use this free Command to activate Dread Marshal or another ability that commands multiple Minions. Any additional Command actions during the round cost their normal AP.</p>\n<p>Prerequisites Religion 16 ranks, Absolute Dominion, Grave Retinue</p>\n<p>Works automatically: the first Command of a single undead Minion each round costs 0 AP (never Dread Marshal).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

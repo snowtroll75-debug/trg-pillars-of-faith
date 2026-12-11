@@ -1,0 +1,39 @@
+{
+  "_id": "eVqAZLEe5VSkVDEt",
+  "name": "Iron Command",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/iron-command.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 4 ranks",
+    "active": true,
+    "description": "<p>UNDEAD LIEGE</p>\n<p>Mindless dead were made to obey; your will reminds them of that fact.<br>When a mindless undead creature attempts its saving throw against your Grave Command, treat its result as one degree worse. This cannot reduce a result below Fumble.</p>\n<p>Prerequisites Religion 4 ranks</p>\n<p>Works automatically: a mindless undead's save against your Grave Command is one degree worse (never below Fumble).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "FW56wPbV3Q6syBpT",
+  "name": "Bone-Splinter Strike",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/bone-splinter.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Level 8",
+    "active": true,
+    "description": "<p>ATTACK FLOURISH UNDEAD HUNTER</p>\n<p>You have learned where the dead are weakest. A precisely delivered blow can disrupt the joints, tendons and necromantic bindings that give unnatural movement to lifeless flesh.<br>Action 2 AP<br>Make a melee Strike against a corporeal Undead creature.<br>If the Strike hits, the target’s Speed is reduced by 5 feet until the beginning of your next turn.<br>On a critical hit, its Speed is instead reduced by 10 feet, and it cannot Step until the beginning of your next turn.<br>These effects do not stack with themselves.<br>This feat has no effect on incorporeal Undead or creatures whose movement cannot reasonably be disrupted through physical injury.</p>\n<p>Prerequisites Undead Hunter, Level 8</p>\n<p>Use (2 AP; target a corporeal undead): your melee Strike through the core; a hit takes 5 feet off its Speed (10 and no Step on a critical) until the beginning of your next turn. Not cumulative.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Flourish, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!FW56wPbV3Q6syBpT"
+}

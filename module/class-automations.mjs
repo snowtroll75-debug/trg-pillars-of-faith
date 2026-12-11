@@ -1029,7 +1029,7 @@ export const CLASS_AUTOMATIONS = Object.freeze({
 });
 
 export const CLASS_PASSIVE_HINTS = Object.freeze({
-  "archivist's prayer book": "Works automatically: the Prayer Book is a gear item on your sheet — open it to record spells; memorise from it on the Magic tab.",
+  "archivist's prayer book": "Works automatically: your Prayer Book is the Spellbook gear item on your sheet (granted with the class) — open it to record spells; memorise from it on the Magic tab.",
   "scholarly exegesis": "Works automatically: every Religion check offers Intelligence in place of Wisdom — tick it when the check is academic.",
   "deific aspects": "Nothing to do: an Archivist's casting needs no Divine Aspect; one granted by another rule works normally.",
   "apocryphist": "Works automatically: +2 circumstance is offered on Identify Power, Recall Knowledge and Research; +1 to Counteract is offered on Spellcraft rolls.",

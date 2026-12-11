@@ -1,0 +1,38 @@
+{
+  "_id": "4vwL6UknwuaiBUoS",
+  "name": "Hearthbound Courage",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/hearthbound-courage.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Hearthward",
+    "active": true,
+    "description": "<p>HALFLING EMOTION MENTAL</p>\n<p>The greatest courage of the small folk comes not from a desire for glory, but from an unwillingness to abandon their companions.<br>Action Reaction<br>Trigger An ally within 30 feet fails a saving throw against a fear effect.<br>You call out encouragement, reminding your companion that they are not facing the danger alone. The ally gains a +2-circumstance bonus to their next saving throw against the same fear effect, provided the saving throw occurs within the next minute.<br>If the effect does not allow another saving throw, this ability grants no further benefit. The ally must be capable of hearing and understanding you.</p>\n<p>Prerequisites Level 5, Hearthward</p>\n<p>Offered as the Reaction when an ally within 30 feet fails a save against a fear effect: +2 circumstance waits on their next save against it within a minute. It stacks with Hearthward's +1 racial (a different type).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Halfling",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Emotion, Mental",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "racial"
+    }
+  }
+}

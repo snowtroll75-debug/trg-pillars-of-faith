@@ -1,0 +1,40 @@
+{
+  "_id": "NXxGiiQ6lRI1LDtP",
+  "name": "Beacon of Restoration",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/beacon-of-restoration.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 14, Restoring Grace",
+    "active": true,
+    "description": "<p>BLESSED</p>\n<p>You are no longer a servant of the divine—you are a radiant node of restoration, walking among mortals.<br>You may use your Lay on Hands spell to heal in a number of different ways instead of healing HP:<br>• The spell acts as a Restoration spell.<br>• The spell stops bleeding as if using a Cure spell.<br>• The spell acts as a Remove Disease spell.<br>• The spell heals all allies within 30 feet of half the usual amount</p>\n<p>Prerequisites Level 14, Restoring Grace</p>\n<p>Use: cast your Lay On Hands as a Restoration, a bleed-stopping Cure, a Remove Disease, or a half-strength heal for every ally within 30 feet.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!NXxGiiQ6lRI1LDtP"
+}

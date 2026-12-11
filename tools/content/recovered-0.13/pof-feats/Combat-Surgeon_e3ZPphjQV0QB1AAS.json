@@ -1,0 +1,39 @@
+{
+  "_id": "e3ZPphjQV0QB1AAS",
+  "name": "Combat Surgeon",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/combat-surgeon.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 8 ranks, Battle Medic",
+    "active": true,
+    "description": "<p>MEDIC</p>\n<p>Your hands work at battlefield speed without sacrificing precision.<br>The Battle Medic feat costs you 2 AP instead of 3 AP. If another ability also reduces the AP cost of Battle Medic, the minimum cost is 1 AP.<br>You still use the normal Treat Wounds DC and all normal limitations of Battle Medic.</p>\n<p>Prerequisites Medicine 8 ranks, Battle Medic</p>\n<p>Use: Battle Medic's Treat Wounds for 2 AP — the usual DC and limits.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Medic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

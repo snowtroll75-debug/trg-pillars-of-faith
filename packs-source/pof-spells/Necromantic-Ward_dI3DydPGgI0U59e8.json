@@ -1,0 +1,99 @@
+{
+  "_id": "dI3DydPGgI0U59e8",
+  "name": "Necromantic Ward",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/necromantic-ward.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 5,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Necromantic Ward",
+        "target": "self",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "resistance",
+            "label": "Necromantic Ward",
+            "scope": "Saving throws against spells of the Soul school",
+            "auto": true,
+            "when": {
+              "checkTypes": [
+                "save"
+              ],
+              "traits": [
+                "soul"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "defence",
+        "target": "self",
+        "field": "resistance",
+        "value": "essence",
+        "note": "Necromantic Ward"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the saving throw bonus increases by +1 (max +4)",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 4
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Undead Hunter",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Warding",
+    "description": "UNDEAD HUNTER UTILITY WARDING\nUndead Hunter Specialist Spell\nCast 2 AP (somatic, verbal)\nDuration 10 minutes\n\nYou infuse yourself with positive energy providing protection against the attacks of undead creatures. You gain a +2 resistance bonus to all saving throws made against spells of the Soul school and Essence Resistance.\n\nWarping Options:\n+2 PP: the saving throw bonus increases by +1 (max +4).\n\nPillars of Faith, Chapter 10. +2 resistance bonus to saves against Soul-school spells (pre-ticked on a Soul-trait spell) and Resistance to essence, for 10 minutes."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookChapter": 10,
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!dI3DydPGgI0U59e8"
+}

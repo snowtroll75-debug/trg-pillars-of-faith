@@ -1,0 +1,40 @@
+{
+  "_id": "kjfTcjXzdUPizVem",
+  "name": "Death-Pattern Reader",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/death-pattern-reader.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Religion 5 ranks",
+    "active": true,
+    "description": "<p>INVESTIGATION UNDEAD HUNTER</p>\n<p>Every restless corpse tells a story. You have learned to read the scars of undeath, recognising the telltale signs of the powers that created and sustain the unnatural creature.<br>Whenever you successfully identify an Undead creature using Religion or Undead Lore, you may determine one additional piece of information from the following:<br>• One of the creature’s weaknesses, resistances or immunities.<br>• Whether the creature is acting independently or is subject to an external supernatural control effect.<br>• Whether the creature possesses an ability that allows it to regenerate, rejuvenate or return after destruction.<br>The information must be relevant to the identified creature. If none of the selected information applies, the GM informs you of this.<br>Furthermore, you gain a +2-circumstance bonus to your next Survival check made to Track that creature within the following 24 hours.</p>\n<p>Prerequisites Undead Hunter, Religion 5 ranks</p>\n<p>Works automatically: after a successful Religion or Undead Lore Recall Knowledge on an undead, choose one more thing to learn (the GM answers from its sheet); +2 circumstance waits on your next Track of it within 24 hours.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Investigation, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!kjfTcjXzdUPizVem"
+}

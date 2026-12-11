@@ -17,6 +17,7 @@ import { undeadLordsEnabled, undeadLordsPicks } from "./campaign-options.mjs";
 import { martyrsAegisShare } from "./pass-automations.mjs";
 import { wornEffectSuppressed } from "./worn-effects.mjs";
 import { registerCoreReactions } from "./core-reactions.mjs";
+import { registerExpansion } from "./expansion/index.mjs";
 
 /** Chapter 1 — the four new traits. */
 export const TRAITS = ["haunt", "investigation", "spirit", "unliving"];
@@ -273,4 +274,8 @@ export function registerContent(api, moduleId) {
   // THE REROLLS AND REDUNDANT ANATOMY, OFFERED AS THEY TRIGGER (0.12.4, TRG
   // Prime 3.696.0 CD1 and 3.685.0's critical reaction). See core-reactions.mjs.
   registerCoreReactions(api, moduleId);
+  // THE V1.2 EXPANSION (0.13.0): the Alchemist, Blessed by the Gods and Medic
+  // class feats, the Undead Hunter and Undead Liege archetypes, the two
+  // Halfling feats and the Undead Hunter specialist spells. See module/expansion/.
+  registerExpansion(api, moduleId);
 }

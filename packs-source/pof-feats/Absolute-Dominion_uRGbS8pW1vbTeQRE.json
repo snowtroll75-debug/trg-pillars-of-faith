@@ -1,0 +1,40 @@
+{
+  "_id": "uRGbS8pW1vbTeQRE",
+  "name": "Absolute Dominion",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/absolute-dominion.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 14 ranks, Legion Command, Seize the Leash",
+    "active": true,
+    "description": "<p>UNDEAD LIEGE</p>\n<p>Your command settles into dead flesh like an iron nail driven through a coffin lid.<br>When an undead creature gains a Failure against your Grave Command, it is controlled for 10 minutes instead of 1 minute. On a Fumble, it is controlled until your next daily preparation instead of 10 minutes.<br>The effect still ends if you or an ally knowingly uses a hostile action against the controlled creature, and the creature still counts against your Control Levels.</p>\n<p>Prerequisites Religion 14 ranks, Legion Command, Seize the Leash</p>\n<p>Works automatically: Grave Command's Failure lasts 10 minutes and its Fumble until your next daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!uRGbS8pW1vbTeQRE"
+}

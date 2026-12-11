@@ -22,10 +22,11 @@ import { grantVesperynSight } from "../module/vesperyn.mjs";
 import { secondDisciplineUpdate } from "../module/second-discipline.mjs";
 import { registerLiturgyHooks } from "../module/liturgy.mjs";
 import { registerItemLightHooks } from "../module/item-lights.mjs";
+import { registerExpansionHooks } from "../module/expansion/index.mjs";
 
 const MODULE_ID = "trg-pillars-of-faith";
 const MODULE_SYSTEM = "trg-prime";
-const REQUIRED_SYSTEM = "3.696.0";
+const REQUIRED_SYSTEM = "3.707.2";
 
 // Campaign options (0.11.0): the Undead Lords bonus Archetype feat, a
 // checkbox in Configure Settings.
@@ -72,6 +73,12 @@ registerLiturgyHooks();
 // LANTERN LIGHT (0.12.1): the Lantern of the Veil and the Last Road relic
 // shed their light while held and invested.
 registerItemLightHooks();
+
+// THE V1.2 EXPANSION (0.13.0): the hooks its feats, archetypes and spells
+// answer — Lay On Hands' riders, the Strike and Medicine riders, the
+// condition watch for Intercessor's Hand, Grave Command's release, the
+// Undead Liege's Control Levels, Gravebound Bulwark and the Prepared trait.
+registerExpansionHooks();
 
 // SECOND DISCIPLINE (0.12.1): the second discipline brings its 1st-level
 // specialist spell and not its 7th-level Advanced one.

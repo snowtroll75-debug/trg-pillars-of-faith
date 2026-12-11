@@ -1,0 +1,39 @@
+{
+  "_id": "Fv6xOH2Bb2Q2AwNW",
+  "name": "Master Physician",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/master-physician.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 14 ranks, Steady Hands, Surgical Precision",
+    "active": true,
+    "description": "<p>MEDIC</p>\n<p>Your patients survive things that should have become epitaphs.<br>Creatures you successfully Treat Wounds become temporarily immune to your Treat Wounds for 30 minutes instead of 1 hour.<br>In addition, once per patient per day, when you Fail or Fumble a Medicine check made to First Aid, Resuscitate, Treat Disease, Treat Injury, Treat Toxin or Treat Wounds that patient, you may reroll the check and must use the second result.</p>\n<p>Prerequisites Medicine 14 ranks, Steady Hands, Surgical Precision</p>\n<p>Works automatically: 30 minutes of Treat Wounds immunity, not an hour; a failed or fumbled Medicine check to First Aid, Resuscitate or Treat Disease, Injury, Toxin or Wounds is offered one reroll per patient per day (the second result stands).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Medic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

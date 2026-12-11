@@ -1,0 +1,40 @@
+{
+  "_id": "xK9cz41L4DfhC0MN",
+  "name": "Caustic Cocktail",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/caustic-cocktail.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 4 ranks",
+    "active": true,
+    "description": "<p>ALCHEMIST ATTACK PREPARED</p>\n<p>With a snap of cork and flick of wrist, you mix devastation on the fly and lob it with uncanny precision.<br>Action 2 AP<br>You create and throw a quick-mixed alchemical vial (acid, bottled lightning, fire oil, liquid ice or toxic gas). The vial has a level equal to your own -1.<br>You must have the appropriate ingredients and formula for the vial to use it, however once per day, you may use this feat without needing ingredients, representing a field improvisation.</p>\n<p>Prerequisites Crafting 4 ranks</p>\n<p>Use (2 AP, Prepared): choose acid, bottled lightning, fire oil, liquid ice or toxic gas — a vial of your level − 1 is made from the core pack and thrown through the core's bomb Strike. Once a day it needs no ingredients (tracked).</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Attack, Prepared, Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!xK9cz41L4DfhC0MN"
+}

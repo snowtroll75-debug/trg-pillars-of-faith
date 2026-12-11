@@ -1,0 +1,40 @@
+{
+  "_id": "BUOaurvSMFVfBfys",
+  "name": "Grave Retinue",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/grave-retinue.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 6 ranks",
+    "active": true,
+    "description": "<p>UNDEAD LIEGE</p>\n<p>You have learned to sustain a larger court of the dead without losing your grip upon any one servant.<br>Increase your Control Levels by 4, but only when determining how many levels of undead creatures you can control.<br>When you reach 12 ranks in Religion, this increase becomes +8.</p>\n<p>Prerequisites Religion 6 ranks</p>\n<p>Works automatically: +4 Control Levels for undead only (+8 at Religion 12 ranks).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!BUOaurvSMFVfBfys"
+}

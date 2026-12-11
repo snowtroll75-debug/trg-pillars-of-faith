@@ -1,0 +1,39 @@
+{
+  "_id": "Dapk0p40EJQFk85X",
+  "name": "Revival Echo",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/revival-echo.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Restoring Grace",
+    "active": true,
+    "description": "<p>BLESSED FOCUS</p>\n<p>Your blessing leaves behind an echo of life, ready to spark again even at the edge of death.<br>When a creature you’ve affected with Lay on Hands is reduced to 0 HP within the next minute, you may use your Reaction to prevent them from dropping to 0 HP and instead leave them at 1 HP. The target is considered to have never had the dying condition.<br>Be aware that if the target is reduced to 0 HP from a critical effect, this feat does not remove the associated injury.</p>\n<p>Prerequisites Level 10, Restoring Grace</p>\n<p>Works automatically: for a minute after your Lay On Hands, the creature's fall to 0 HP is offered to you as a Reaction (Focus) — it stays at 1 HP and never gains Dying (a critical's injury stands).</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

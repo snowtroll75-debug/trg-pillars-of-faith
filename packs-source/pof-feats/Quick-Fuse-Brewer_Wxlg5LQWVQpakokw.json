@@ -1,0 +1,40 @@
+{
+  "_id": "Wxlg5LQWVQpakokw",
+  "name": "Quick Fuse Brewer",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/quick-fuse-brewer.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 6 ranks",
+    "active": true,
+    "description": "<p>ALCHEMIST</p>\n<p>You've trained your hands to instinctively combine ingredients in moments of danger.<br>You can create one alchemical item (of level equal to or less than half your own) in 1 minute with a successful Create (Crafting) check.<br>Additionally, you may, once per round draw an alchemical item from your pack and use it for 1 AP.</p>\n<p>Prerequisites Crafting 6 ranks</p>\n<p>Use: create an alchemical item (level ≤ half yours) in 1 minute with a Create (Crafting) check. Drawing an alchemical item and using it once per round for 1 AP is the table's.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!Wxlg5LQWVQpakokw"
+}

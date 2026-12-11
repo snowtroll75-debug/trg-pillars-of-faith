@@ -1,0 +1,40 @@
+{
+  "_id": "XWRYy9HAbwKCnZJ2",
+  "name": "Tincture Toolkit",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/tincture-toolkit.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 4 ranks",
+    "active": true,
+    "description": "<p>ALCHEMIST PREPARED</p>\n<p>Where others need time and tools, you just need a dropper, a spark, and a little nerve.<br>You gain the ability to prepare tinctures—small, single-use utility doses—each morning or during downtime. You can prepare 2 tinctures per day, choosing from the following list:<br>• Lock-Eater Oil – Apply to a mundane lock; it rusts and opens in 1d4 rounds<br>• Flashfume Capsule – Throw at your feet to create smoke in a 10-ft. radius for 2 rounds (provides concealment)<br>• Glassgrip Gel – Grants advantage on one Climb (Climbing) or Trickery (Thievery) check<br>• Soothing Salts – End one Fatigued or Sickened condition on a creature (once per target per day)<br>• Reagent Seal – Press against a broken item; holds it together for 10 minutes as if mended<br>Tinctures are not powerful enough to be used in combat outside of skill checks or setup actions (except Flashfume). They expire after 24 hours and can’t be sold.<br>For every additional 4 ranks you have in the Crafting Skill (8, 12, 16 etc), you gain an additional use per day.</p>\n<p>Prerequisites Crafting 4 ranks</p>\n<p>Use: prepare a tincture (2 a day, +1 per 4 Crafting ranks from 8) — Lock-Eater Oil, Flashfume Capsule, Glassgrip Gel, Soothing Salts or Reagent Seal — and Use again to apply one. Each expires after 24 hours and can't be sold.</p>",
+    "usesPerDay": "2",
+    "bonusUses": 0,
+    "usesValue": 2,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Prepared, Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!XWRYy9HAbwKCnZJ2"
+}

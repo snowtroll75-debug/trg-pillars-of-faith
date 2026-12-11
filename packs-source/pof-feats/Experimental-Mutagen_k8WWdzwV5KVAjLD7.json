@@ -1,0 +1,40 @@
+{
+  "_id": "k8WWdzwV5KVAjLD7",
+  "name": "Experimental Mutagen",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/experimental-mutagen.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 4 ranks",
+    "active": true,
+    "description": "<p>ALCHEMIST</p>\n<p>You’ve finally cracked the unstable chain that unlocks bodily transformation—just don't ask what it does to your kidneys.<br>You can create one alchemical item (of level equal to or less than half your own) in 1 minute with a successful Create (Crafting) check.<br>You gain the ability to craft and consume Basic Mutagens. At level 4, choose two from the list below (all bonuses are item unless stated otherwise):<br>• Bruteform: +2 Strength; -1 DB; +2 Intimidate<br>• Cerebral Bloom: +2 Intelligence; -2 Fortitude saves; advantage on Recall Knowledge<br>• Nightbane Draft: Gain Darkvision; Essence Resistance; -2 Will saves<br>• Chameleon Tonic: +4 to Stealth checks; can't speak coherently for duration<br>• Springstep Serum: Speed +10 ft., +2 Acrobatics; -1 DR</p>\n<p>Prerequisites Crafting 4 ranks</p>\n<p>Use: choose your two Basic Mutagen formulas; create an alchemical item (level ≤ half yours) in 1 minute with a Create (Crafting) check; drink a mutagen (2 AP) — a second one overrides the first on a DC 18 Fortitude save (Sickened 1 on a Failure, 2 on a Fumble).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!k8WWdzwV5KVAjLD7"
+}

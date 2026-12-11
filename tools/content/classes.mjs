@@ -165,7 +165,10 @@ export const ARCHIVIST = classItem({
   hitPoints: 4, skillPoints: 4,
   grantedFeats: "1: Heighten Spell, 1: Scribe Scroll, 1: Spell Substitution",
   classAbilities: "1: Archivist's Prayer Book, 1: Scholarly Exegesis, 1: Recite from the Text, 1: Archival Discipline, 1: Deific Aspects",
-  grantedGear: "Prayer Book",
+  // THE CORE'S ONE SPELLBOOK (0.13.3, Graham's ruling of 24 November 2026:
+  // every book caster gets the core's free Spellbook). Restored to the builder
+  // in 0.13.4; the 0.13.3 change had been made on the compiled packs.
+  grantedGear: "Spellbook",
   magicalTradition: "divinity", magicalAbility: "intelligence",
   casterStyle: "learned", memorisationStyle: "book",
   cantripsPerDay: 4, spellBookFirstPicks: 6,
@@ -186,7 +189,8 @@ export const ARCHIVIST_GEAR = gear({
   name: "Prayer Book",
   price: 50,
   traits: "Stores Spells",
-  description: html("Granted for free the moment a character takes the Archivist class. Open this item's own sheet to see the book grow — six PP 2 Divinity spells at 1st level, two more every level after — and to add spells to it as slots open up. Being in the book is not the same as knowing it for the day: memorise from it at daily preparation (the Magic tab's Memorisation card) before a spell in it can be cast, or Recite from the Text to reach one in the moment.\n\nThe book may hold prayers of religions other than your own; recording a prayer is not accepting it. Specialist spells cannot be learned by copying them in."),
+  // NO LONGER GRANTED (0.13.3): the entry stays so that links to it resolve.
+  description: "<p><strong>No longer granted (Pillars of Faith 0.13.3).</strong> The Archivist is now granted the core's one Spellbook, which works exactly as this book did. TRG Prime 3.712.4's migration turns an Archivist's existing Prayer Book into the Spellbook, keeping every recorded spell. This entry stays only so that older links to it still resolve.</p>",
   system: { spellbookContainer: true }
 });
 

@@ -122,7 +122,8 @@ equal("A Grimward repertoire: one pick a level from 2nd, core swaps", classes.Gr
 equal("A Healer repertoire: one pick a level from 2nd, one swap a level from 5th", classes.Healer.flags["trg-prime"].repertoire, { pickStep: 1, pickFrom: 2, swapStep: 1, swapFrom: 5 });
 equal("A Shaman repertoire: as the Healer's", classes.Shaman.flags["trg-prime"].repertoire, { pickStep: 1, pickFrom: 2, swapStep: 1, swapFrom: 5 });
 ok("A Folkwarden repertoire is the core schedule (no flag)", !classes.Folkwarden.flags["trg-prime"].repertoire);
-ok("A Archivist has no repertoire (a book caster) and grants the Prayer Book", !classes.Archivist.flags["trg-prime"].repertoire && classes.Archivist.system.grantedGear === "Prayer Book");
+// 0.13.3 (Graham, 24 Nov 2026): every book caster gets the core's one Spellbook; the Prayer Book stays, granted by nothing.
+ok("A Archivist has no repertoire (a book caster) and grants the core's Spellbook", !classes.Archivist.flags["trg-prime"].repertoire && classes.Archivist.system.grantedGear === "Spellbook");
 equal("A Healer's granted spells: Cure, Restoration, Stabilise, Touch of Healing at 1st", levelled(classes.Healer.system.grantedSpells), [{ level: 1, name: "Cure" }, { level: 1, name: "Restoration" }, { level: 1, name: "Stabilise" }, { level: 1, name: "Touch of Healing" }]);
 ok("A only the Healer grants spells from the class itself", CLASSES.filter((c) => c.system.grantedSpells).map((c) => c.name).join() === "Healer");
 equal("A the Spirit Communion allowance is the printed ladder", [1, 5, 6, 11, 12, 17, 18, 20].map(spiritCommunionAllowance), [
@@ -224,7 +225,11 @@ if (haveSystem) {
   for (const c of CLASSES) {
     ok(`C ${c.name} does not shadow a core class`, !coreClasses.has(c.name.toLowerCase()));
     for (const { name } of levelled(c.system.grantedFeats)) ok(`C ${c.name} granted feat "${name}" is a core feat`, coreFeats.has(name.toLowerCase()));
-    for (const { name } of levelled(c.system.grantedGear)) ok(`C ${c.name} granted gear "${name}" is ours`, CLASS_GEAR.some((g) => g.name === name) && !coreGear.has(name.toLowerCase()));
+    // 0.13.3: the Archivist's Spellbook is the core's one book, on purpose.
+    for (const { name } of levelled(c.system.grantedGear)) {
+      if (c.name === "Archivist" && name === "Spellbook") { ok(`C Archivist granted gear "Spellbook" is the core's`, coreGear.has("spellbook")); continue; }
+      ok(`C ${c.name} granted gear "${name}" is ours`, CLASS_GEAR.some((g) => g.name === name) && !coreGear.has(name.toLowerCase()));
+    }
   }
   for (const a of abilities) ok(`C class ability "${a.name}" does not shadow a core ability`, !coreAbilities.has(a.name.toLowerCase()));
   // Specialist spells arrive with the Grimoire block (Chapter 10); until
@@ -324,8 +329,8 @@ equal("D nineteen class automations", Object.keys(CLASS_AUTOMATIONS).length, 19)
 ok("D the automations file has no static import of the system", !/from "\.\.\/\.\.\/sys|trg-prime\/module/.test(fs.readFileSync(path.join(ROOT, "module", "class-automations.mjs"), "utf8")));
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
-equal("D module version", manifest.version, "0.12.5");
-equal("D requires TRG Prime 3.696.0+", manifest.relationships.systems[0].compatibility.minimum, "3.696.0");
+equal("D module version", manifest.version, "0.13.4");
+equal("D requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 ok("D pof-classes extends classes; pof-gear extends gear", manifest.packs.find((p) => p.name === "pof-classes")?.flags["trg-prime"].extends === "classes" && manifest.packs.find((p) => p.name === "pof-gear")?.flags["trg-prime"].extends === "gear");
 
 /* ------------------------------------------------------------------ */

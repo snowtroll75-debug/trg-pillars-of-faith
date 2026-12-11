@@ -1,0 +1,67 @@
+{
+  "_id": "brqiR28S5xYmOGGN",
+  "name": "Undeath Sense",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/undeath-sense.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "sense",
+        "target": "targets",
+        "category": "tertiary",
+        "detects": "the presence of undead (not their location) — Grave Sense",
+        "rollWith": ""
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Undead Hunter",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Soul",
+    "description": "SOUL UNDEAD HUNTER UTILITY\nUndead Hunter Specialist Spell\nCast 2 AP (verbal, somatic)\nRange touch\nTargets 1 creature\nDuration 10 minutes\n\nYou grant the target the ability to pick up on the subtle scents and disturbances to the natural order that are specific to the living dead. This grants the target your Grave Sense ability for the duration.\n\nPillars of Faith, Chapter 10. The target gains your Grave Sense for 10 minutes (a tertiary sense on its senses line); the GM is whispered what it senses."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookChapter": 10,
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!brqiR28S5xYmOGGN"
+}

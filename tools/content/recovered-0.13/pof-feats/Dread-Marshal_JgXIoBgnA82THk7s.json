@@ -1,0 +1,39 @@
+{
+  "_id": "JgXIoBgnA82THk7s",
+  "name": "Dread Marshal",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/dread-marshal.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 6 ranks",
+    "active": true,
+    "description": "<p>AUDITORY CONCENTRATE UNDEAD LIEGE</p>\n<p>Your dead move as a formation rather than a collection of corpses.<br>Action 1 AP<br>Requirements At least two undead Minions you control within 60 feet can perceive your command.<br>Issue the same simple command to up to three undead Minions you control. Each affected Minion acts as though you had used the normal Command action upon it.<br>At Religion 12 ranks, you may affect up to five undead Minions. Minions that require different instructions must still be commanded separately.</p>\n<p>Prerequisites Religion 6 ranks</p>\n<p>Use (1 AP): one shared command to up to three undead Minions within 60 feet (five at Religion 12 ranks); needs at least two in range.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Concentrate, Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

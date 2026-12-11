@@ -2,6 +2,31 @@
 
 The full notes for each release are in `release-notes-<version>.md` beside this file. This file is the running record.
 
+## 0.13.4 — 11 December 2026 — the source restored, on TRG Prime 3.721.42
+
+- **Source restored.** 0.13.0–0.13.3 were never pushed, and their source tree was lost; only the installed 0.13.3 package survived. This release rebuilds the full source from it on top of 0.12.6. The 68 documents of the V1.2 expansion are kept as recovered JSON (`tools/content/recovered-0.13/`), laid into the packs by `tools/content/recovered.mjs`; 0.13.3's Spellbook change is back in the builders. The rebuilt packs match the installed 0.13.3 packs document for document, apart from Foundry V14's own migration of those installed packs.
+- **Fixed again (from 0.13.2, lost from 0.13.3).** A token placed after the scene loaded has its conditions recorded as it is placed, so Intercessor's Hand, Grace Unbound and Burdenbearer's Vow are offered the first time it gains a condition. Restoring Grace's line in the Warp? dialog says when the warp is applied for you and when you tick it.
+- **Harness.** The eleven suites re-pinned to 0.13.4 and the expansion's counts; new `verify-expansion` (35 checks). 9,690 checks, all green, against TRG Prime 3.721.42.
+- **Live.** A Blessed placed after the scene loaded was offered Grace Unbound against her own Deafened.
+- **Manifest.** Verified on TRG Prime 3.721.42; still requires 3.707.2.
+- See `release-notes-0.13.4.md`.
+
+## 0.13.3 — 24 November 2026 (rebuilt from a package; recorded in 0.13.4)
+
+- The Archivist is granted the core's one Spellbook instead of the Prayer Book, which stays in the compendium, granted by nothing. Built from the installed 0.13.1 package, so it lacked 0.13.2's two fixes.
+
+## 0.13.2 — 23 November 2026 (recorded in 0.13.4)
+
+- A newly placed token's first condition was missed by the expansion's condition watchers; Restoring Grace's Warp? line clarified.
+
+## 0.13.1 — 23 November 2026 (recorded in 0.13.4)
+
+- Restoring Grace applies its 2-PP warp without raising the Casting DC.
+
+## 0.13.0 — 23 November 2026 — the V1.2 expansion (recorded in 0.13.4)
+
+- 68 documents from *TRG Prime: Pillars of Faith* V1.2: Alchemist, Blessed by the Gods and Medic class feats on the core's archetypes; the Undead Hunter and Undead Liege archetypes with Grave Sense and Grave Command; two Halfling feats; six specialist spells; the Prepared trait; mutagens and tinctures; 60 icons. Requires TRG Prime 3.707.2.
+
 ## 0.12.5 — 17 November 2026
 
 - **Fixed.** A keep-better reroll no longer prints its line twice. A line is added only when an ally answered.

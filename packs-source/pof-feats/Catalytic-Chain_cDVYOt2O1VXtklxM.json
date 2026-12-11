@@ -1,0 +1,40 @@
+{
+  "_id": "cDVYOt2O1VXtklxM",
+  "name": "Catalytic Chain",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/catalytic-chain.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 10 ranks, Quick Fuse Brewer",
+    "active": true,
+    "description": "<p>ALCHEMIST PREPARED</p>\n<p>The chemical reactions of your bombs ignite one another in spectacular succession.<br>When you hit a creature with an alchemical bomb or splash weapon, you may target a second creature within 10 feet as a free action, rolling a separate attack with disadvantage. On a hit, they take half damage and full splash effects.</p>\n<p>Prerequisites Crafting 10 ranks, Quick Fuse Brewer</p>\n<p>Use (free, Prepared) after a vial hits: target a second creature within 10 feet; the attack is rolled with disadvantage, and a hit deals half the vial's damage plus its full splash.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Prepared, Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!cDVYOt2O1VXtklxM"
+}

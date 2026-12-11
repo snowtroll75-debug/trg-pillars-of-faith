@@ -1,0 +1,40 @@
+{
+  "_id": "O79dPKZgLEM8Z296",
+  "name": "Shrapnel Bloom",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/shrapnel-bloom.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 6 ranks",
+    "active": true,
+    "description": "<p>ALCHEMIST PREPARED</p>\n<p>Your vials don’t just explode—they erupt into a flower of razor shards, punishing tight formations and careless foes.<br>When you throw a vial (alchemical splash weapon), you may choose to have it detonate as a shard bomb as well. The effects of the vial are resolved normally, but the vial is also treated as a Shard Bomb of 3 levels lower than the original vial.</p>\n<p>Prerequisites Crafting 6 ranks</p>\n<p>Use (Prepared) when a thrown splash vial hits: the target also takes a Shard Bomb 3 levels lower — its damage and bleed applied; its splash placed by hand.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Prepared, Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!O79dPKZgLEM8Z296"
+}

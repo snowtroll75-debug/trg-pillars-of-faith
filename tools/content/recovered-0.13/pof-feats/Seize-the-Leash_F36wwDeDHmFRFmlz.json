@@ -1,0 +1,39 @@
+{
+  "_id": "F36wwDeDHmFRFmlz",
+  "name": "Seize the Leash",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/seize-leash.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 8 ranks",
+    "active": true,
+    "description": "<p>UNDEAD LIEGE</p>\n<p>Another necromancer’s claim is merely a knot waiting for you to pull loose.<br>When you use Grave Command or the Control Undead spell against an undead creature already controlled by another creature, the target no longer treats its saving throw result as one degree higher merely because it is already controlled.<br>Other bonuses or protections granted by its controller apply normally.</p>\n<p>Prerequisites Religion 8 ranks</p>\n<p>Works automatically on Grave Command. Control Undead's own step-up is a note on the core spell — the GM leaves it off.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "kf6z8l5GZ2Mmupih",
+  "name": "Shield of Resolve",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/shield-of-resolve.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sacred Conduit",
+    "active": true,
+    "description": "<p>BLESSED</p>\n<p>You interpose your will between harm and those under your protection, shielding them with radiant conviction.<br>When you cast Lay on Hands the target gains a +1-luck bonus to DB and saving throws for 1 minute. If the target was below half HP, they also gain an additional +1 per die of HP healed.<br>Be aware that the target can receive the luck bonuses from this spell once and if Lay on Hands is used again, it replaces the original bonus.</p>\n<p>Prerequisites Sacred Conduit</p>\n<p>Works automatically: Lay On Hands gives its target +1 luck to DB and saving throws for 1 minute, +1 per die healed if they were below half HP; a new casting replaces it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!kf6z8l5GZ2Mmupih"
+}

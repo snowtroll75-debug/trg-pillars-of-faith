@@ -1,0 +1,40 @@
+{
+  "_id": "BqH0OxYiXZ5hWyFf",
+  "name": "Mutagen Mastery",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/mutagen-mastery.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 14 ranks, Experimental Mutagen",
+    "active": true,
+    "description": "<p>ALCHEMIST</p>\n<p>You are no longer a mere mortal body—you are a flexible engine of transmutation.<br>Your mutagens are more powerful than those of others and gain the following modifiers:<br>• Your mutagens have double the duration.<br>• You may design one Signature Mutagen that combines effects from any two basic mutagens and reduces all drawbacks by half.<br>• Consuming a second mutagen overrides the first but subjects you to no saving throw and no penalties.<br>This feat may unlock access to experimental mutagens (GM approval), such as permanent transformations or mutations with narrative effects.</p>\n<p>Prerequisites Crafting 14 ranks, Experimental Mutagen</p>\n<p>Works automatically: your mutagens last twice as long, and a second overrides the first with no save. Use to design and brew your Signature Mutagen (two Basic Mutagens, drawbacks halved).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!BqH0OxYiXZ5hWyFf"
+}

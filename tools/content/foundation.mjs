@@ -27,6 +27,7 @@ import {
 } from "./builders.mjs";
 import { UNLIVING_ABILITIES, UNLIVING_ARCHETYPE_FEATS, UNLIVING_CLASS_FEATS, UNLIVING_WEAPONS, UNLIVING_SPELLS, UNLIVING_AFFLICTIONS, UNLIVING_ITEMS } from "./unliving.mjs";
 import { HAUNTS, SPIRIT_ACTORS, HAUNT_JOURNAL } from "./haunts.mjs";
+import { withRecovered } from "./recovered.mjs";
 
 const text = JSON.parse(fs.readFileSync(new URL("./book-text.json", import.meta.url), "utf8"));
 
@@ -505,7 +506,7 @@ export const FEATS = [
 ];
 
 /** The pack layout: logical system pack each of ours extends. */
-export const PACKS = [
+const BUILT_PACKS = [
   { name: "pof-races", label: "Pillars of Faith: Races", extends: "races", docs: RACES },
   { name: "pof-heritages", label: "Pillars of Faith: Heritages", extends: "heritages", docs: HERITAGES },
   { name: "pof-backgrounds", label: "Pillars of Faith: Backgrounds", extends: "backgrounds", docs: BACKGROUNDS },
@@ -543,5 +544,9 @@ export const PACKS = [
   { name: "pof-haunts", label: "Pillars of Faith: Haunts & Spirits", type: "Actor", docs: [...HAUNTS, ...SPIRIT_ACTORS] },
   { name: "pof-journals", label: "Pillars of Faith: GM Guides", type: "JournalEntry", docs: HAUNT_JOURNAL }
 ];
+
+// THE 0.13.x DOCUMENTS (0.13.4): recovered from the installed 0.13.3 packs and
+// laid over the builders' output by id; see recovered.mjs.
+export const PACKS = BUILT_PACKS.map((pack) => ({ ...pack, docs: withRecovered(pack.name, pack.docs) }));
 
 export { stableId };

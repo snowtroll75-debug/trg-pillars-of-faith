@@ -1,0 +1,68 @@
+{
+  "_id": "wEjg2gqFv4EEbDoJ",
+  "name": "Glassgrip Gel (Tincture)",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/tincture.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0.1,
+    "price": 0,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable",
+    "description": "<p>Grants advantage on one Climb (Climbing) or Trickery (Thievery) check.</p>\n<p>A tincture from Tincture Toolkit (Pillars of Faith, Chapter 5): not powerful enough for combat outside skill checks or setup actions (except Flashfume); it expires after 24 hours and can't be sold. Apply it from Tincture Toolkit's Use.</p>",
+    "uses": 1,
+    "activation": "varies",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookChapter": 5,
+      "consumable": {
+        "kind": "other",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Glassgrip Gel (Tincture)",
+          "effects": [
+            {
+              "kind": "note",
+              "text": "Apply it from Tincture Toolkit's Use."
+            }
+          ]
+        }
+      },
+      "alchemical": {
+        "section": "Other",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "",
+        "delivery": "",
+        "baseLevel": 1,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 0,
+        "tablePrice": 0,
+        "offTable": false,
+        "priceRuling": null
+      },
+      "pofExpansion": {
+        "tincture": "glassgrip"
+      }
+    }
+  },
+  "_key": "!items!wEjg2gqFv4EEbDoJ"
+}

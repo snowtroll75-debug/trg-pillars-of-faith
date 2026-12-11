@@ -1,0 +1,63 @@
+{
+  "_id": "mSErb1KZPjOF5EcH",
+  "name": "Speak with Soul",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/speak-with-soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": "1 minute",
+    "range": "10 feet",
+    "area": "",
+    "targets": "1 soul",
+    "duration": "10 minutes",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The soul is not undead, is not compelled to speak or be truthful, and knows what it knew in life."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Undead Hunter",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Soul",
+    "description": "SAVE SOUL UNDEAD HUNTER\nUndead Hunter Specialist Spell\nCast 1 minute (verbal, somatic, material)\nRange 10 feet\nTargets 1 soul\nSaving Throw Will\nDuration 10 minutes\n\nYou commune with the soul of a dead creature. To cast this spell, you must be at the soul’s place of death or be in the soul’s presence, whether it is contained in a receptacle, powers an intelligent magic item, or other possibilities. The soul can attempt a Will save to resist the spell as if it were alive.\nA soul contacted this way can speak normally in any language it knows. Unlike speak with dead and similar spells, you are not limited to asking questions and can engage in normal conversation with the soul (and vice versa). The soul isn’t an undead creature and isn’t compelled to speak or be truthful. Generally, the soul only knows what it knew in life, although souls that persisted with awareness of their surroundings after death may have more to offer.\n\nPillars of Faith, Chapter 10. The soul's Will save is rolled; the GM is given the terms of the conversation (no dialogue is invented)."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookChapter": 10,
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

@@ -179,12 +179,13 @@ equal("B 0.7.1 — Share Burden's caster takes the condition on (casterGains, 3.
 equal("B Word of Censure's ladder: Frightened 1 / 2 / 3 and Dazed on a Fumble", spells["Word of Censure"].system.effects.filter((e) => e.kind === "condition").map((e) => [e.condition, e.value, e.onSave.join("+")]), [["frightened", 1, "success"], ["frightened", 2, "failure"], ["frightened", 3, "fumble+blunder"], ["dazed", 1, "fumble+blunder"]]);
 equal("B Binding Cord's Failure slows every speed", spells["Binding Cord"].system.effects.find((e) => e.value === -10).slot, "allSpeeds");
 equal("B Exemplar's Grace chooses a save or a ranked skill at the cast", spells["Exemplar's Grace"].system.effects[0].chooseFrom, "savesOrRankedSkills");
-equal("B Sacred Toll (0.1.0) still ships beside the Grimoire, the two borrowed spells and Wail of the Departed (0.9.0)", PACKS.find((p) => p.name === "pof-spells").docs.length, FOUNDATION_SPELLS.length + 65 + 2 + 1);
+equal("B Sacred Toll (0.1.0) still ships beside the Grimoire, the two borrowed spells and Wail of the Departed (0.9.0)", PACKS.find((p) => p.name === "pof-spells").docs.length, FOUNDATION_SPELLS.length + 65 + 2 + 1 + 6); // 0.13.0: six specialist spells (recovered)
 // Rooted Soul is BOTH a Myrathi racial feat (Chapter 5) and a Verdant
 // spell (Chapter 10) in the book. Nothing grants the spell by name, so
 // the by-name grant dedupe never meets the pair; kept as printed and
 // flagged for Graham.
-equal("B no name is used twice across the packs (Rooted Soul, the book's own pair, excepted)", PACKS.flatMap((p) => p.docs.map((d) => d.name)).filter((n, i, all) => all.indexOf(n) !== i), ["Rooted Soul"]);
+// 0.13.0: Steady Hands, a V1.2 feat beside the Folkwarden's spell, is allowed as Rooted Soul is.
+equal("B no name is used twice across the packs (Rooted Soul and Steady Hands, feat/spell pairs, excepted)", PACKS.flatMap((p) => p.docs.map((d) => d.name)).filter((n, i, all) => all.indexOf(n) !== i).sort(), ["Rooted Soul", "Steady Hands"]);
 
 /* ------------------------------------------------------------------ *
  * C. Resolution
@@ -265,9 +266,9 @@ ok("D a second Use replaces the pick (grantedBy on the spell)", /grantedBy\?\.so
 ok("D the automations file has no static import of the system", !/from "\.\.\/\.\.\/sys|trg-prime\/module/.test(auto));
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
-equal("D module version", manifest.version, "0.12.5");
+equal("D module version", manifest.version, "0.13.4");
 ok("D pof-aspects extends divine-aspects and is in the folder", manifest.packs.find((p) => p.name === "pof-aspects")?.flags[SYS].extends === "divine-aspects" && manifest.packFolders[0].packs.includes("pof-aspects"));
-ok("D packs-source/pof-aspects and pof-spells are built", fs.existsSync(path.join(ROOT, "packs-source", "pof-aspects")) && fs.readdirSync(path.join(ROOT, "packs-source", "pof-aspects")).length === 22 && fs.readdirSync(path.join(ROOT, "packs-source", "pof-spells")).length === 69);
+ok("D packs-source/pof-aspects and pof-spells are built", fs.existsSync(path.join(ROOT, "packs-source", "pof-aspects")) && fs.readdirSync(path.join(ROOT, "packs-source", "pof-aspects")).length === 22 && fs.readdirSync(path.join(ROOT, "packs-source", "pof-spells")).length === 75); // 0.13.0: +6
 
 /* ------------------------------------------------------------------ */
 // 2111 at 0.11.1: Exorcise's warp carries bonusValue and bonusMax (two mod-key checks).

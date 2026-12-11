@@ -1,0 +1,39 @@
+{
+  "_id": "debazLhEZ4pw1koA",
+  "name": "Sunder the Leash",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/sunder-leash.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Level 10, Religion 10 ranks",
+    "active": true,
+    "description": "<p>CONCENTRATE FOCUS UNDEAD HUNTER WARDING</p>\n<p>You have studied the invisible bonds through which necromancers command the dead. With a forceful invocation, you can briefly interrupt those bonds without claiming dominion over the creature yourself.<br>Action R<br>Trigger An Undead creature within 30 feet that you can see receives a command through a magical control effect, and you can perceive the command being issued.<br>Attempt a Religion check against the controlling creature’s Level DC.<br>Critical The Undead creature cannot carry out the triggering command and cannot receive another command from the same controller until the end of its next turn.<br>Success The triggering command is disrupted. The Undead creature cannot carry it out during the current turn.<br>Partial The command is briefly weakened, but the Undead creature continues to obey normally.<br>Failure The command is unaffected.<br>Sunder the Leash does not end the underlying control effect, transfer control to you or free the Undead creature permanently.<br>An intelligent Undead creature remains capable of acting independently when prevented from following a specific command.</p>\n<p>Prerequisites Undead Hunter, Level 10, Religion 10 ranks</p>\n<p>Use as the Reaction (Focus; target the commanded undead): Religion against its controller's Level DC (read from the control register, or entered); a Critical blocks that controller's commands until the end of its next turn.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Focus, Warding, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "BfZpJN0GTFeo6VcB",
+  "name": "Intercessor's Hand",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/intercessors-hand.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sacred Conduit, Level 8",
+    "active": true,
+    "description": "<p>BLESSED FOCUS</p>\n<p>You are the hand between harm and ruin. With a sudden invocation, you lift the burdens placed on your allies by pain, strain, or psychic trauma.<br>Action R; Trigger An ally within 30 feet gains or worsens one of the following conditions: Dazed, Weakened, or Injured.<br>You call on your divine connection to alleviate the triggering condition. The Dazed or Weakened condition is lowered by 2 and the Injured condition by 1.<br>You must be aware that the target has suffered the condition to use this ability.</p>\n<p>Prerequisites Sacred Conduit, Level 8</p>\n<p>Offered as the Reaction (Focus) when an ally within 30 feet gains or worsens Dazed, Weakened or Injured: Dazed or Weakened −2, Injured −1.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

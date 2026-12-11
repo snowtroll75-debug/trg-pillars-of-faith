@@ -1,0 +1,38 @@
+{
+  "_id": "G4kA0ZqVXOYUvf2Q",
+  "name": "A Place at the Table",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/place-at-table.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 15, Diplomacy 10 ranks",
+    "active": true,
+    "description": "<p>HALFLING AUDITORY EMOTION MENTAL</p>\n<p>No matter how dark the road becomes, you understand that a shared meal and a familiar voice can restore something that weapons and spells cannot.<br>When you and at least one ally spend 30 minutes sharing a meal and resting in a reasonably safe location, you may attempt a Diplomacy check against the Level DC of the highest-level participating ally.<br>On a success, each participating ally gains temporary HP equal to half your level, rounded down.<br>On a critical success, each gains temporary HP equal to your level instead.<br>These temporary HP last for 8 hours or until depleted. A creature can benefit from A Place at the Table only once per day.</p>\n<p>Prerequisites Level 15, Diplomacy 10 ranks</p>\n<p>Use (target the allies at the meal): Diplomacy against the Level DC of the highest-level ally — temporary HP (half your level; your level on a Critical) for 8 hours; once per day per creature.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Halfling",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Auditory, Emotion, Mental",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "racial"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "xsFuBF1KupIq0n1W",
+  "name": "Forensic Eye",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/forensic-eye.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 4 ranks",
+    "active": true,
+    "description": "<p>MEDIC</p>\n<p>A wound is a record. You have learned how to read it.<br>When you use Medicine to Recall Knowledge about an injury, corpse, poison or cause of death, you gain a +2-circumstance bonus to the check.<br>A forensic examination that would normally require 10 minutes can be completed in 1 minute. On a Critical result, the GM should also provide one additional useful detail, such as the likely weapon, damage type, approximate time of injury or an unusual contaminant.</p>\n<p>Prerequisites Medicine 4 ranks</p>\n<p>+2 circumstance is offered on Medicine Recall Knowledge (tick it for an injury, corpse, poison or cause of death). The 1-minute examination and the Critical's extra detail are the GM's.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Medic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 2,
+          "type": "circumstance",
+          "label": "Forensic Eye",
+          "scope": "Recall Knowledge (Medicine) about an injury, corpse, poison or cause of death",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "medicine"
+            ],
+            "actions": [
+              "recallKnowledge"
+            ]
+          }
+        }
+      ],
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!xsFuBF1KupIq0n1W"
+}

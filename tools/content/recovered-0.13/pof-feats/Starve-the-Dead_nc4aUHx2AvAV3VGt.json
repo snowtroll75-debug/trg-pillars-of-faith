@@ -1,0 +1,39 @@
+{
+  "_id": "nc4aUHx2AvAV3VGt",
+  "name": "Starve the Dead",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/starve-dead.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Level 12, Religion 12 ranks",
+    "active": true,
+    "description": "<p>CONCENTRATE UNDEAD HUNTER WARDING</p>\n<p>Some undead survive by consuming the vitality of their victims. You have learned to interfere with the terrible exchange, denying the creature the nourishment it seeks.<br>Action R<br>Trigger An Undead creature within 30 feet that you can see would regain HP directly as a result of damaging a living creature.<br>Attempt a Religion check against the Undead creature’s Fortitude DC.<br>Critical The creature gains no HP from the triggering effect and cannot regain HP through the same ability until the end of its next turn.<br>Success The creature gains no HP from the triggering effect.<br>Partial The HP regained from the triggering effect is reduced by half, rounded down.<br>Failure The creature regains HP normally.<br>Starve the Dead does not prevent the damage inflicted upon the victim, suppress unrelated Fast Healing or Regeneration, or interfere with healing provided by another creature.</p>\n<p>Prerequisites Undead Hunter, Level 12, Religion 12 ranks</p>\n<p>Use as the Reaction (target the feeding undead, enter the HP it regains): Religion against its Fortitude DC — the HP it should not have is taken back off; a Critical also bars that ability until the end of its next turn.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Warding, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

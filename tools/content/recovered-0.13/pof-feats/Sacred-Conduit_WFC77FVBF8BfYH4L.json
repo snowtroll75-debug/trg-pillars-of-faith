@@ -1,0 +1,39 @@
+{
+  "_id": "WFC77FVBF8BfYH4L",
+  "name": "Sacred Conduit",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/sacred-conduit.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Wis +3",
+    "active": true,
+    "description": "<p>BLESSED FOCUS</p>\n<p>Your divine spark radiates through your hands and your magic alike, empowering healing with a subtle resonance of purpose.<br>When you cast any spell which has the healing trait, you may choose to apply any one of the following benefits:<br>• The target gains a +2-circumstance bonus to the next saving throw they make within one minute.<br>• The target gains +1 DR for 1 minute.<br>• The target is healed of an additional 1d4 HP per 2 PP of the spell cast.</p>\n<p>Prerequisites Wisdom +3</p>\n<p>Offered in the Warp? dialog of every Healing spell you cast (Focus): +2 circumstance to the next save within a minute, +1 DR for a minute, or +1d4 HP per 2 PP.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

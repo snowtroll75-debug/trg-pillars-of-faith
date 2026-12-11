@@ -1,0 +1,72 @@
+{
+  "_id": "zYTATzjFv6qblUUS",
+  "name": "Cerebral Bloom (Basic Mutagen)",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/mutagen.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0.1,
+    "price": 130,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alchemical Consumable Elixir",
+    "description": "<p>+2 Intelligence; −2 Fortitude saves; advantage on Recall Knowledge (all bonuses are item unless stated otherwise).</p>\n<p>Mutagens are consumable alchemical concoctions that temporarily mutate the user’s body and mind for powerful—but often dangerous—effects.<br>• A Mutagen is a level 4 alchemical item.<br>• Using a Mutagen is a 2 AP action (drink), lasts 1 minute by default.<br>• Consuming a second mutagen overrides the first but forces a DC 18 Fortitude save. A failure results in sickened 1 and a fumble in sickened 2.<br>• Mutagens can be crafted during downtime or using feats like Quick-Fuse Brewer.</p>\n<p>Pillars of Faith, Chapter 5 (Experimental Mutagen). Drink it from Experimental Mutagen's Use (2 AP): the effect, its duration (doubled by Mutagen Mastery) and the second-mutagen rules are applied for you.</p>",
+    "uses": 1,
+    "activation": "2 AP (drink)",
+    "itemLevel": 4
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookChapter": 5,
+      "consumable": {
+        "kind": "other",
+        "costColumn": "alchemical",
+        "hands": 1,
+        "traitOmitsConsumable": false,
+        "effect": {
+          "label": "Cerebral Bloom (Basic Mutagen)",
+          "effects": [
+            {
+              "kind": "note",
+              "text": "Only an Alchemist with Experimental Mutagen can consume a mutagen: drink it from that feat's Use (2 AP)."
+            }
+          ]
+        }
+      },
+      "alchemical": {
+        "section": "Elixir",
+        "higherLevel": "",
+        "reagent": "",
+        "terrain": "",
+        "stages": "",
+        "delivery": "",
+        "baseLevel": 4,
+        "bomb": null,
+        "rangeIncrement": 0,
+        "scaling": null,
+        "printedPrice": 130,
+        "tablePrice": 130,
+        "offTable": false,
+        "priceRuling": null
+      },
+      "pofExpansion": {
+        "mutagen": {
+          "key": "cerebralBloom",
+          "keys": [
+            "cerebralBloom"
+          ]
+        }
+      }
+    }
+  }
+}

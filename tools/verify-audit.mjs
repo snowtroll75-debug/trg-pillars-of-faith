@@ -301,7 +301,7 @@ const fakeActor = (name, { value = 10, max = 30, owner = true, dying = false, co
   const reg = [];
   (await import(path.join(ROOT, "module/registration.mjs"))).registerContent(new Proxy({}, { get: (_, n) => (...a) => { reg.push([n, ...a]); return true; } }), "trg-pillars-of-faith");
   ok("O3 the 0.12.2 casting option is gone (it never reached an innate cast)", !reg.some(([n, k]) => n === "registerCastOption" && k === "pof-eternal-resonance"));
-  ok("O4 and the manifest asks for the core that reads the attack row", JSON.parse(read("module.json")).relationships.systems[0].compatibility.minimum === "3.696.0");
+  ok("O4 and the manifest asks for the core that reads the attack row", ["3.696.0", "3.707.2"].includes(JSON.parse(read("module.json")).relationships.systems[0].compatibility.minimum)); // 0.13.0 raised it to 3.707.2
   const R = await import(path.join(ROOT, "module/relay.mjs"));
   const fx = (id, traits, statuses = []) => ({ id, name: `E${id}`, flags: { "trg-prime": { sourceTraits: traits } }, statuses: new Set(statuses) });
   const actor = { hasCondition: (k) => ["frightened", "blinded"].includes(k), effects: [fx("1", "Fear, Mental"), fx("2", "Curse"), fx("3", "Fear", ["frightened"]), fx("4", "Disease")],
@@ -399,7 +399,8 @@ const fakeActor = (name, { value = 10, max = 30, owner = true, dying = false, co
   (await import(path.join(ROOT, "module/registration.mjs"))).registerContent(new Proxy({}, { get: (_, n) => (...a) => { reg.push([n, ...a]); return true; } }), "trg-pillars-of-faith");
   equal("P13 registered: the pay step, the reroll check reaction (after), Redundant Anatomy's critical reaction (after)",
     [reg.filter(([n]) => n === "registerReactionStep").map(([, k]) => k), reg.filter(([n]) => n === "registerCheckReaction").map(([, k, spec]) => [k, typeof spec.after]), reg.filter(([n]) => n === "registerCriticalReaction").map(([, k, spec]) => [k, typeof spec.after])],
-    [["pof-reaction-pay"], [["pof-reroll-reactions", "function"]], [["pof-redundant-anatomy", "function"]]]);
+    // 0.13.0: the V1.2 expansion's steps and check reactions register beside them.
+    [["pof-reaction-pay", "pof-exp-pay-focus-reaction", "pof-exp-grace-unbound", "pof-exp-pay-reaction"], [["pof-reroll-reactions", "function"], ["pof-medic", "function"], ["pof-undead-hunter", "undefined"], ["pof-hearthbound-courage", "function"]], [["pof-redundant-anatomy", "function"]]]);
   // No sheet line still sends a 0.12.4 adoption to the table.
   const stale = [["Ossuary Lamellar", /apply it by hand/], ["Ossuary Board", /resolve the Shove by hand/], ["Deep-Rooted Ironcap", /is a note/], ["Hunter's Fangs", /is a note on the attack/],
     ["Final Sanction", /by hand|is a note/], ["Expert Autopsist", /\+4 on a Critical .* notes/], ["Blood Awakened", /as notes on the card/], ["Redundant Anatomy", /apply the lesser result\.?"?$/], ["Spirit Intercession", /from your sheet/],
@@ -413,10 +414,10 @@ const fakeActor = (name, { value = 10, max = 30, owner = true, dying = false, co
  * ------------------------------------------------------------------ */
 {
   const ids = docs.map((d) => d._id);
-  equal("E1 661 documents, ids unique", [docs.length, new Set(ids).size], [661, 661]);
+  equal("E1 729 documents (661, and 0.13.0's 68), ids unique", [docs.length, new Set(ids).size], [729, 729]);
   equal("E2 Expel Possessor and Break the Evil Eye keep their ids", [byName("Expel Possessor")?._id, byName("Break the Evil Eye")?._id], ["niSzUFPtVMqpVAvc", "84YtcbNvDeYBAAUh"]);
   const manifest = JSON.parse(read("module.json"));
-  equal("E3 version 0.12.5, TRG Prime 3.696.0+, verified on 3.696.1", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified], ["0.12.5", "3.696.0", "3.696.1"]);
+  equal("E3 version 0.13.4, TRG Prime 3.707.2+, verified on 3.721.42", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified], ["0.13.4", "3.707.2", "3.721.42"]); // 0.13.4: re-pinned
 }
 
 console.log(`verify-audit: ${checks} checks — ${failures.length ? `${failures.length} FAILED` : "all green."}`);

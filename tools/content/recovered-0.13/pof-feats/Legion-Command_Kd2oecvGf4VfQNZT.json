@@ -1,0 +1,39 @@
+{
+  "_id": "Kd2oecvGf4VfQNZT",
+  "name": "Legion Command",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/legion-command.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 12 ranks, Dread Marshal, Iron Command",
+    "active": true,
+    "description": "<p>UNDEAD LIEGE</p>\n<p>One word falls from your lips, and an entire graveyard remembers who rules it.<br>When you use Grave Command, you may target up to three undead creatures within range instead of one. Each target attempts its own saving throw, and the results are resolved separately.<br>All controlled creatures count normally against your Control Levels. Grave Command is still expended only once when used in this way.</p>\n<p>Prerequisites Religion 12 ranks, Dread Marshal, Iron Command</p>\n<p>Works automatically: Grave Command takes up to three targets, each with its own save, for one Focus use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

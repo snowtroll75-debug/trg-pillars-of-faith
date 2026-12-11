@@ -1,0 +1,39 @@
+{
+  "_id": "cXIjBqGhMP8MqXpo",
+  "name": "Dual Mutagen Synthesis",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/dual-mutagen.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 8 ranks, Experimental Mutagen",
+    "active": true,
+    "description": "<p>ALCHEMIST PREPARED</p>\n<p>Why settle for one transformation when you can be twice the monster?<br>You may maintain two mutagens at once. When you consume a second mutagen make an Easy (DC -2) Fortitude Save with the following results:<br>Critical the effects of both mutagens last their full duration without penalty.<br>Success both mutagens remain active for 5 rounds.<br>Failure, choose one mutagen to keep active; the other fizzles. You also take 1d6 damage and are Flat-Footed for 1 round.</p>\n<p>Prerequisites Crafting 8 ranks, Experimental Mutagen</p>\n<p>Works through Experimental Mutagen's drink: a second mutagen may be kept beside the first on an Easy Fortitude save (DC 16) — Critical full duration, Success 5 rounds, Failure one fizzles, 1d6 damage and Flat-Footed.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Prepared, Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

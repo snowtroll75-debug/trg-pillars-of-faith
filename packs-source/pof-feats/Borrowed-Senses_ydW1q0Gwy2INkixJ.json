@@ -1,0 +1,40 @@
+{
+  "_id": "ydW1q0Gwy2INkixJ",
+  "name": "Borrowed Senses",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/borrowed-senses.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 8 ranks, Mental Focus 4 ranks",
+    "active": true,
+    "description": "<p>FOCUS UNDEAD LIEGE</p>\n<p>The eyes of your servants are merely windows you have not yet looked through.<br>Action 2 AP<br>Requirements You have an undead Minion under your control within 1 mile.<br>Choose one undead Minion you control. For up to 10 minutes, you may perceive through that creature’s senses instead of your own. You use the Minion’s senses but your own Perception modifier.<br>While perceiving through the Minion you are unaware of your own surroundings except for touch and pain. You may end the effect as a Free Action.</p>\n<p>Prerequisites Religion 8 ranks, Mental Focus 4 ranks</p>\n<p>Use (2 AP, Focus): perceive through an undead Minion within 1 mile for up to 10 minutes; Use again to end it (free). The GM describes what it perceives.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Undead Liege",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!ydW1q0Gwy2INkixJ"
+}

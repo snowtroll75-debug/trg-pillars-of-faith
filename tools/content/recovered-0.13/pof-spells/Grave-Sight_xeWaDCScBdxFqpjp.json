@@ -1,0 +1,78 @@
+{
+  "_id": "xeWaDCScBdxFqpjp",
+  "name": "Grave Sight",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/grave-sight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "",
+    "area": "30-foot emanation",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Whispered to the caster and the GM once the spell is cast."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "cast as a reaction",
+        "mods": {
+          "castApSet": "Reaction"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "cast as a free action",
+        "mods": {
+          "castApSet": 0
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Undead Hunter",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Mental, Visual",
+    "description": "INSIGHT MENTAL UNDEAD HUNTER UTILITY VISUAL\nUndead Hunter Specialist Spell\nCast 1 AP (verbal)\nArea 30-foot emanation\n\nYou see the state of life, death, undeath, and general health of those around you. You can identify the physical health (HP) and any conditions that a creature within the emanation currently has.\n\nWarping Options:\n+2 PP: cast as a reaction.\n+4 PP: cast as a free action.\n\nPillars of Faith, Chapter 10. The HP and conditions of every creature within 30 feet are whispered to you and the GM."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookChapter": 10,
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

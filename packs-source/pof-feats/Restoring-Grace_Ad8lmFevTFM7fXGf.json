@@ -1,0 +1,40 @@
+{
+  "_id": "Ad8lmFevTFM7fXGf",
+  "name": "Restoring Grace",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/restoring-grace.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sacred Conduit",
+    "active": true,
+    "description": "<p>BLESSED METAMAGIC</p>\n<p>You channel not only vitality but renewal of spirit. Your restorative magic lingers, seeking balance within the soul.<br>When you cast any spell which has the healing trait, you automatically warp the spell by 2 PP and do not increase the DC of the spell for this expenditure.<br>Furthermore, you may cast the Restoration spell upon a target an additional time per day.</p>\n<p>Prerequisites Sacred Conduit</p>\n<p>Works automatically: every Healing spell you cast is warped by 2 PP with no increase to its Casting DC (in the Warp? dialog). Restoration offers a second casting on the same target today.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Metamagic, Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!Ad8lmFevTFM7fXGf"
+}

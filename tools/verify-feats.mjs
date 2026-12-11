@@ -200,7 +200,9 @@ for (const a of ARCHETYPE_ABILITIES) {
 }
 // Names never collide across item types (grant dedupe is by name).
 const everyName = allDocs.map((d) => d.name);
-equal("B no name is used twice across the packs (Rooted Soul — the book's own feat/spell pair — excepted)", everyName.filter((n, i) => everyName.indexOf(n) !== i), ["Rooted Soul"]);
+// 0.13.4: re-pinned. 0.13.0–0.13.3 changed these and their harness edits were lost with that source tree (see tools/content/recovered.mjs).
+// 0.13.0: Steady Hands, the V1.2 feat beside the Folkwarden's spell of that name, is allowed as Rooted Soul is (0.13.0 report §5).
+equal("B no name is used twice across the packs (Rooted Soul and Steady Hands — feat/spell pairs — excepted)", everyName.filter((n, i) => everyName.indexOf(n) !== i).sort(), ["Rooted Soul", "Steady Hands"]);
 ok("B the Inquisitor archetype's Inquisition is named apart from the Grimward's", abilities["Inquisition (Inquisitor)"] && CLASS_ABILITIES.some((a) => a.name === "Inquisition"));
 equal("B the natural attacks are companions-pack weapons", FEAT_WEAPONS.map((w) => [w.type, w.system.natural, w.system.group, w.system.category]), FEAT_WEAPONS.map(() => ["weapon", true, "Brawling", "Unarmed"]));
 
@@ -288,7 +290,8 @@ const calls = [];
 const fake = new Proxy({}, { get: (_, name) => (...args) => { calls.push([name, ...args]); return true; } });
 registerContent(fake, "trg-pillars-of-faith");
 const of = (fn) => calls.filter((c) => c[0] === fn);
-equal("D registers the thirteen archetypes", of("registerArchetype").map((c) => c[1]).sort(), Object.keys(ARCHETYPE_REGISTRATIONS).sort());
+// 0.13.0: the expansion registers Undead Hunter and Undead Liege itself.
+equal("D registers the thirteen archetypes, and the expansion's two", of("registerArchetype").map((c) => c[1]).sort(), [...Object.keys(ARCHETYPE_REGISTRATIONS), "Undead Hunter", "Undead Liege"].sort());
 equal("D five archetypes open a class list at a tier", Object.entries(ARCHETYPE_REGISTRATIONS).filter(([, s]) => s.classGrants.length).map(([n, s]) => [n, s.classGrants[0], s.tierGrants[0]]), [["Inquisitor", "Grimward", "Expert"], ["Lifebearer", "Healer", "Adept"], ["Liturgist", "Archivist", "Adept"], ["Spirit Walker", "Shaman", "Adept"]]);
 equal("D registers the two class-skill grants", of("registerClassSkillGrant").map((c) => c[1].name), ["inquisitor", "lifebearer"]);
 equal("D registers nine feat-access lists", of("registerFeatAccess").length, 9);
@@ -335,12 +338,12 @@ ok("D Manifest Spirit removes the manifested attack when dismissed", /manifested
 ok("D the preparation cap counts Full Satchel copies", /featCount\(actor, "Full Satchel"\)/.test(auto3));
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
-equal("D module version", manifest.version, "0.12.5");
-equal("D requires TRG Prime 3.696.0+", manifest.relationships.systems[0].compatibility.minimum, "3.696.0");
+equal("D module version", manifest.version, "0.13.4");
+equal("D requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 ok("D pof-companions extends the companions pack and is in the folder", manifest.packs.find((p) => p.name === "pof-companions")?.flags[SYS].extends === "companions" && manifest.packFolders[0].packs.includes("pof-companions"));
-equal("D pof-feats holds the twelve background feats, the four families and Chapter 9's 62 Unliving feats (0.9.0)", PACKS.find((p) => p.name === "pof-feats").docs.length, 12 + 93 + 13 + 48 + 13 + 7 + 55);
-ok("D the entry script requires 3.696.0", /REQUIRED_SYSTEM = "3\.696\.0"/.test(fs.readFileSync(path.join(ROOT, "scripts", "pillars-of-faith.mjs"), "utf8")));
-ok("D packs-source/pof-feats and pof-companions are built", fs.existsSync(path.join(ROOT, "packs-source", "pof-companions")) && fs.readdirSync(path.join(ROOT, "packs-source", "pof-feats")).length === 241);
+equal("D pof-feats holds the twelve background feats, the four families and Chapter 9's 62 Unliving feats (0.9.0)", PACKS.find((p) => p.name === "pof-feats").docs.length, 12 + 93 + 13 + 48 + 13 + 7 + 55 + 50); // 0.13.0: the V1.2 expansion's 50 feats (recovered)
+ok("D the entry script requires 3.707.2", /REQUIRED_SYSTEM = "3\.707\.2"/.test(fs.readFileSync(path.join(ROOT, "scripts", "pillars-of-faith.mjs"), "utf8")));
+ok("D packs-source/pof-feats and pof-companions are built", fs.existsSync(path.join(ROOT, "packs-source", "pof-companions")) && fs.readdirSync(path.join(ROOT, "packs-source", "pof-feats")).length === 291); // 0.13.0: +50 (recovered)
 
 /* ------------------------------------------------------------------ */
 const EXPECTED_CHECKS = 0;

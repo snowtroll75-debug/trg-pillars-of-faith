@@ -1,0 +1,41 @@
+{
+  "_id": "oqkOuvMWdYd1BPSQ",
+  "name": "Undead Liege",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/undead-liege.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 4 ranks, Mental Focus 2 ranks",
+    "active": true,
+    "description": "<p>Death is not the end of service. You have studied the chains that bind corpse to soul and will to grave, learning to bend the restless dead beneath your command.<br>You gain the Grave Command ability (see below).<br>For the purpose of controlling undead, you increase your Control Levels by 2 when determining how many levels of undead you can control.<br>Any undead controlled through Grave Command counts against your Control Levels.<br>If you or an ally knowingly uses a hostile action against an undead creature controlled by Grave Command, the effect immediately ends. A creature released in this way is aware that you controlled it.</p>\n<p>Prerequisites Religion 4 ranks, Mental Focus 2 ranks</p>\n<p>Progression Requirements Religion +10 ranks</p>\n<p>Works automatically: Grave Command arrives as a Focus ability; +2 Control Levels that only undead may fill (with Grave Retinue's +4/+8), declared on this feat and recalculated as you take and release undead. Use shows the calculation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Grave Command",
+    "grantedFeats": "",
+    "progressionRequirements": "Religion +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "controlLevelBonus": 0,
+      "bookCategory": "archetype"
+    }
+  },
+  "_key": "!items!oqkOuvMWdYd1BPSQ"
+}

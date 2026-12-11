@@ -1,0 +1,73 @@
+{
+  "_id": "XsHPYaO91Ma8Aoqp",
+  "name": "Steady Hands",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/steady-hands.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 4 ranks",
+    "active": true,
+    "description": "<p>MEDIC</p>\n<p>Blood, screaming and shaking ground do not change the work that needs doing.<br>When you make a First Aid or Resuscitation check, a Fumble is treated as a Failure instead. A Blunder is resolved normally.<br>Furthermore, you ignore up to 2 points of circumstance penalties caused by poor light, cramped conditions, weather or battlefield distraction when performing a Medicine action.</p>\n<p>Prerequisites Medicine 4 ranks</p>\n<p>Works automatically: a Fumble on First Aid or Resuscitation is a Failure (a Blunder stands). Offered on Medicine checks: cancel 1 or 2 points of circumstance penalty from poor light, cramped conditions, weather or battlefield distraction.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Medic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "untyped",
+          "label": "Steady Hands",
+          "scope": "Cancels 1 point of circumstance penalty from poor light, cramped conditions, weather or battlefield distraction",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "medicine"
+            ]
+          }
+        },
+        {
+          "kind": "modifier",
+          "value": 2,
+          "type": "untyped",
+          "label": "Steady Hands",
+          "scope": "Cancels 2 points of circumstance penalty from poor light, cramped conditions, weather or battlefield distraction",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "medicine"
+            ]
+          }
+        }
+      ],
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

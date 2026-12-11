@@ -1,0 +1,39 @@
+{
+  "_id": "AI4IbnrqXUSiHOKj",
+  "name": "Residual Reagent",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/residual-reagent.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 8 ranks",
+    "active": true,
+    "description": "<p>ALCHEMIST PREPARED</p>\n<p>Waste not, want not. You’ve learned how to coax one more use out of nearly spent vials.<br>Action 2 AP<br>When you use an alchemical item, roll a d6:<br>• On a 5 or 6, the item is not consumed.<br>• On a 6, its effects persist an additional round or double its usual radius (GM's discretion).<br>Be aware that items such as vials generally explode upon impact and thus cannot be used again.</p>\n<p>Prerequisites Crafting 8 ranks</p>\n<p>Use (2 AP, Prepared) after using an alchemical item: d6 — on a 5 or 6 it is not consumed (a vial that exploded cannot be), and a 6 adds a round or doubles its radius (GM).</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Prepared, Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

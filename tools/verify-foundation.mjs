@@ -334,11 +334,13 @@ equal("C registers the four traits", JSON.stringify(of("registerTraits")[0][1]),
 equal("C registers three languages", of("registerLanguage").length, 3);
 equal("C registers four racial PP rows", of("registerRacialPP").length, 4);
 ok("C every racial PP row is 0", of("registerRacialPP").every((c) => c[2] === 0));
-equal("C registers every automation (Chapters 2, 3, 5, 9 and 10)", of("registerFeatAutomation").length, Object.keys(AUTOMATIONS).length + 19 + 62 + 4 + 2); // 0.12.1: Sacred Marginalia and Final Toll became Uses
-equal("C registers every passive hint (Chapters 2, 3 and 5)", of("registerPassiveAutomation").length, Object.keys(PASSIVE_HINTS).length + 39 + 109); // 0.12.1: two hints became Uses
+// 0.13.4: re-pinned. 0.13.0–0.13.3 changed these and their harness edits were lost with that source tree (see tools/content/recovered.mjs).
+// 0.13.0 (V1.2 expansion): +29 automations, +22 passive hints, one more degree upgrade (Forensic Eye).
+equal("C registers every automation (Chapters 2, 3, 5, 9 and 10, and the V1.2 expansion)", of("registerFeatAutomation").length, Object.keys(AUTOMATIONS).length + 19 + 62 + 4 + 2 + 29); // 0.12.1: Sacred Marginalia and Final Toll became Uses
+equal("C registers every passive hint (Chapters 2, 3 and 5, and the V1.2 expansion)", of("registerPassiveAutomation").length, Object.keys(PASSIVE_HINTS).length + 39 + 109 + 22); // 0.12.1: two hints became Uses
 equal("C registers ten skill substitutions (four background feats, two class abilities, four Chapter 5 feats — Veil Tracker since 0.11.0)", of("registerSkillSubstitution").length, 10);
 equal("C registers the eighteen skill actions in one call", of("registerSkillActions")[0][1].length, 18);
-equal("C registers five degree upgrades (Keeper of Records, Seasoned Hands, Close Reading, Expert Autopsist, Watch the Eyes)", of("registerDegreeUpgrades").length, 5);
+equal("C registers six degree upgrades (Keeper of Records, Seasoned Hands, Close Reading, Expert Autopsist, Watch the Eyes; 0.13.0 one more)", of("registerDegreeUpgrades").length, 6);
 ok("C every call carries the module id", calls.every((c) => c.at(-1) === "trg-pillars-of-faith"));
 
 /* ------------------------------------------------------------------ *
@@ -347,7 +349,7 @@ ok("C every call carries the module id", calls.every((c) => c.at(-1) === "trg-pi
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
 equal("D module id", manifest.id, "trg-pillars-of-faith");
-equal("D requires TRG Prime 3.696.0+", manifest.relationships.systems[0].compatibility.minimum, "3.696.0");
+equal("D requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 for (const pack of PACKS) {
   const m = manifest.packs.find((p) => p.name === pack.name);
   // 0.10.0: an Actor pack (the haunts) and a JournalEntry pack (the GM's guide) extend nothing.

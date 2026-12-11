@@ -1,0 +1,40 @@
+{
+  "_id": "EvB7QwVeT3csbwho",
+  "name": "Salt and Iron",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/salt-and-iron.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Level 6, Religion 6 ranks, Crafting 4 ranks",
+    "active": true,
+    "description": "<p>MANIPULATE UNDEAD HUNTER</p>\n<p>The oldest hunters understood that destroying the dead required more than a sharp blade. Salt, cold iron and carefully prepared substances could interrupt the unnatural energies holding a corpse together.<br>Action 10 minutes<br>Requirements You possess a weapon, ordinary salt, iron filings and suitable oil or another binding medium.<br>You may prepare one melee weapon or 10 pieces of ammunition with a mixture designed to interfere with the regenerative abilities of Undead creatures.<br>The first successful Strike made with the prepared weapon or ammunition against an Undead creature suppresses that creature’s Fast Healing or Regeneration until the beginning of your next turn.<br>The target may attempt a Fortitude saving throw against your Level DC to resist this effect. On a Success or better, its regenerative abilities are unaffected.<br>The preparation remains effective for 1 hour or until its effect is triggered.<br>You may have only one active preparation created through this feat at a time.<br>Salt and Iron does not bypass immunities, interfere with ordinary magical healing or prevent an Undead creature from returning through a rejuvenation ability.</p>\n<p>Prerequisites Undead Hunter, Level 6, Religion 6 ranks, Crafting 4 ranks</p>\n<p>Use (10 minutes): prepare a melee weapon or 10 pieces of ammunition for 1 hour (one at a time). Its first hit on an undead: Fortitude against your Level DC — on a Partial or worse its Fast Healing and Regeneration are suppressed until the beginning of your next turn.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Manipulate, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!EvB7QwVeT3csbwho"
+}

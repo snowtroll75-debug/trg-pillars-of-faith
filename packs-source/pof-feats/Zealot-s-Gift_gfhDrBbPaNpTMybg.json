@@ -1,0 +1,40 @@
+{
+  "_id": "gfhDrBbPaNpTMybg",
+  "name": "Zealot's Gift",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/zealots-gift.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Shield of Resolve",
+    "active": true,
+    "description": "<p>BLESSED</p>\n<p>Your divine touch ignites your allies’ will to fight, turning defence into divine retaliation.<br>When you cast Lay on Hands, the target gains a +1-luck bonus to melee attack rolls and damage on their next attack.<br>If the target has the same divine aspect or alignment trait as you, increase the bonus to +2.</p>\n<p>Prerequisites Shield of Resolve</p>\n<p>Works automatically: Lay On Hands gives +1 luck (+2 with a shared divine aspect or alignment trait) to the target's next melee attack roll and its damage.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!gfhDrBbPaNpTMybg"
+}

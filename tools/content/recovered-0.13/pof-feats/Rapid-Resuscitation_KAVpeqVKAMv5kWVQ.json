@@ -1,0 +1,39 @@
+{
+  "_id": "KAVpeqVKAMv5kWVQ",
+  "name": "Rapid Resuscitation",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/rapid-resuscitation.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 6 ranks",
+    "active": true,
+    "description": "<p>MEDIC</p>\n<p>You can restore breathing and circulation before anyone else has finished shouting for help.<br>Your Resuscitation action costs 2 AP without increasing its Difficulty. You may reduce the action to 1 AP by increasing the Difficulty by one step.<br>This replaces the normal AP reduction for Resuscitation while you use this feat.</p>\n<p>Prerequisites Medicine 6 ranks</p>\n<p>Use: Resuscitation for 2 AP at its normal difficulty — the core's prompt then offers 1 AP for one step harder.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Medic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

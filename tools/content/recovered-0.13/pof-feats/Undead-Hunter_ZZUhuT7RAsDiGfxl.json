@@ -1,0 +1,76 @@
+{
+  "_id": "ZZUhuT7RAsDiGfxl",
+  "name": "Undead Hunter",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/undead-hunter.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Religion 4 ranks",
+    "active": true,
+    "description": "<p>Undead manifest in all manner of guises and you have dedicated yourself to hunting them down and destroying them.<br>You have trained extensively to learn and understand the abilities and capabilities of undead creatures. You may add the Undead Lore specialist skill. Furthermore, you gain a +1-circumstance bonus to all saving throws made against the effects of creatures with the undead type.<br>Finally, you gain the Grave Sense Ability (see below). You may gain Undead Hunter Specialist Spells by selecting the Specialist Spell feat.</p>\n<p>Prerequisites Religion 4 ranks</p>\n<p>Progression Requirements Religion +10 ranks</p>\n<p>Works automatically: Undead Lore joins your specialist skills; +1 circumstance to saves against an undead creature's effects (pre-ticked when the roll names an undead source, offered otherwise); Grave Sense arrives as an ability; the Specialist Spell feat offers Undead Hunter specialist spells.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Grave Sense",
+    "grantedFeats": "",
+    "progressionRequirements": "Religion +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Undead Lore",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "circumstance",
+          "label": "Undead Hunter",
+          "scope": "Saving throws against the effects of creatures with the undead type",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "sourceTypes": [
+              "undead"
+            ]
+          }
+        },
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "circumstance",
+          "label": "Undead Hunter",
+          "scope": "Saving throws against the effects of creatures with the undead type — tick if this one is",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "sourceTypes": [
+                "undead"
+              ]
+            }
+          }
+        }
+      ],
+      "bookCategory": "archetype"
+    }
+  }
+}

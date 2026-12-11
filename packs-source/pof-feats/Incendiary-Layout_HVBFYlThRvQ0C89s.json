@@ -1,0 +1,40 @@
+{
+  "_id": "HVBFYlThRvQ0C89s",
+  "name": "Incendiary Layout",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/incendiary-layout.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 8 ranks, Grenadier",
+    "active": true,
+    "description": "<p>ALCHEMIST</p>\n<p>You’ve mastered the science of zoning and pressure—carefully layering vials into strategic trap-points that detonate when the enemy least expects it.<br>Action 2 AP (manipulate)<br>You’ve mastered the science of zoning and pressure—carefully layering vials into strategic trap-points that detonate when the enemy least expects it. The vial remains inert until one of the following occurs:<br>• A creature enters the square (or adjacent to it).<br>• You use a 1 AP (concentrate) action (if within 60 feet and line of sight).<br>• A pre-set trigger condition is met (set when planted, e.g., “when a creature ends its turn within 5 feet”).<br>When triggered, the vial explodes as per Grenadier.<br>The vial’s effect remains until detonated or after 1 hour, after which it becomes inert.</p>\n<p>Prerequisites Crafting 8 ranks, Grenadier</p>\n<p>Use (2 AP, manipulate): plant a vial with an optional pre-set trigger; Use again to detonate it as a Grenadier blast (1 AP within 60 feet, or free when its trigger is met). Inert after 1 hour; the GM is told when it is planted.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!HVBFYlThRvQ0C89s"
+}

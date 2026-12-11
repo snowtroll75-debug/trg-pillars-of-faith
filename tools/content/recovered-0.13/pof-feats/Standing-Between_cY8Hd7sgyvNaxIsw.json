@@ -1,0 +1,39 @@
+{
+  "_id": "cY8Hd7sgyvNaxIsw",
+  "name": "Standing Between",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/standing-between.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Undead Hunter, Level 8, Religion 8 ranks",
+    "active": true,
+    "description": "<p>DEFENCE UNDEAD HUNTER</p>\n<p>You know the signs of an undead creature preparing to seize another’s soul. Your warning comes at the instant between danger and disaster.<br>Action R<br>Trigger An ally within 30 feet whom you can see is required to attempt a saving throw against a fear, possession or Soul Drain effect originating from an Undead creature.<br>You issue a warning and direct your ally to resist the supernatural assault.<br>The ally gains a +2-circumstance bonus to the triggering saving throw.<br>The ally must be capable of hearing and understanding you.<br>Standing Between provides no benefit against effects that do not allow a saving throw.</p>\n<p>Prerequisites Undead Hunter, Level 8, Religion 8 ranks</p>\n<p>Offered as the Reaction when an ally within 30 feet must save against a fear, possession or Soul Drain effect from an undead: +2 circumstance to that save.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Defence, Undead Hunter",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

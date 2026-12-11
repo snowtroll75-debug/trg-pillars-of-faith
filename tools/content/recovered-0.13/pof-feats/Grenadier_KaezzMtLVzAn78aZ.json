@@ -1,0 +1,39 @@
+{
+  "_id": "KaezzMtLVzAn78aZ",
+  "name": "Grenadier",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/grenadier.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 6 ranks",
+    "active": true,
+    "description": "<p>ALCHEMIST</p>\n<p>You’ve modified your thrown vials with reinforced casings and volatile fuses, designed to detonate on impact across wider areas. You’re less a chemist—more a battlefield artillery specialist.<br>When you throw an alchemical vial with the Attack trait, you may instead choose to throw it as a Grenadier blast:<br>• It targets an area (grid intersection or square) within the vial’s normal range, not a creature.<br>• The Attack trait is removed, and it gains the Save trait; all creatures in the area must make a Basic Reflex save against your Crafting DC.<br>• A level 1 vial has a 5-foot radius area of effect. For every additional 3 levels of the vial, the radius increases by 5 feet.<br>Be aware that you cannot apply any damage modifiers from feats to the damage inflicted by a vial using this feat.</p>\n<p>Prerequisites Crafting 6 ranks</p>\n<p>Use (1 AP): throw a vial as an area — target every creature in its radius (5 feet, +5 per 3 vial levels); each makes a basic Reflex save against your Crafting DC on the vial's own damage, with no feat damage modifiers.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Alchemist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

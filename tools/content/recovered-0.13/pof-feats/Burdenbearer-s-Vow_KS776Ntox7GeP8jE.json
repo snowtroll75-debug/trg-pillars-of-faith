@@ -1,0 +1,39 @@
+{
+  "_id": "KS776Ntox7GeP8jE",
+  "name": "Burdenbearer's Vow",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/burdenbearers-vow.svg",
+  "type": "feat",
+  "system": {
+    "source": "Pillars of Faith",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Intercessor's Hand, Level 12",
+    "active": true,
+    "description": "<p>BLESSED</p>\n<p>You have sworn to carry divine burdens not just for others—but for yourself, when no one else can.<br>You may now use Intercessor’s Hand on yourself</p>\n<p>Prerequisites Intercessor's Hand, Level 12</p>\n<p>Works automatically: Intercessor's Hand (and Grace Unbound) are offered for your own conditions.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Blessed by the Gods",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookCategory": "class",
+      "sourcebookEdition": "V1.2"
+    }
+  }
+}

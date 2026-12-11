@@ -1,0 +1,72 @@
+{
+  "_id": "i0HGNJSvgKz9rdoN",
+  "name": "Death Eater",
+  "img": "modules/trg-pillars-of-faith/assets/expansion/death-eater.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 undead creature",
+    "duration": "",
+    "defence": "Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Non-undead targets are unaffected. The marks are laid once the saves are rolled."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affect an additional target",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Undead Hunter",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Essence, Soul",
+    "description": "ESSENCE UNDEAD HUNTER SAVE SOUL\nUndead Hunter Specialist Spell\nCast 1 AP (verbal)\nRange 30 feet\nTargets 1 undead creature\nSaving Throw Fortitude\n\nYou direct energy towards a nearby undead creature. The undead creature becomes more susceptible to attacks based upon the outcome of its saving throw.\nCritical No effect\nSuccess The undead creature takes 1d8 secondary essence damage from the next physical attack that hits it before the end of your turn.\nPartial The undead creature takes 1d8 secondary essence damage from the next physical attack that hits it before the beginning of your next turn.\nFailure The undead creature takes 1d8 secondary essence damage from all attacks that strike it before the end of your next turn.\nFumble As failure but the damage is 2d8.\n\nWarping Options:\n+2 PP: affect an additional target.\n\nPillars of Faith, Chapter 10. Each undead's save lands a mark: its next physical hit (Success, Partial) or every hit (Failure, Fumble) adds 1d8 (Fumble 2d8) secondary essence, rolled and applied on the attacker's Strike, until the printed turn."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "bookChapter": 10,
+      "sourcebookEdition": "V1.2"
+    }
+  },
+  "_key": "!items!i0HGNJSvgKz9rdoN"
+}

@@ -82,12 +82,14 @@ ok("B2b the one-shot warps are checkboxes, not counts (0.7.1 — live: a number 
 const calls = [];
 const fake = new Proxy({}, { get: (_, name) => (...args) => { calls.push([name, ...args]); return true; } });
 registerContent(fake, "trg-pillars-of-faith");
-equal("B3 registerContent registers the three through registerSpellWarps", calls.filter((c) => c[0] === "registerSpellWarps").map((c) => c[1]).sort(), ["Guiding Luminescence", "Renewed Restoration", "Swift Mender"]);
+// 0.13.4: re-pinned. 0.13.0–0.13.3 changed these and their harness edits were lost with that source tree (see tools/content/recovered.mjs).
+// 0.13.0 (V1.2 expansion): Restoring Grace's warp joins the three.
+equal("B3 registerContent registers the three, and Restoring Grace, through registerSpellWarps", calls.filter((c) => c[0] === "registerSpellWarps").map((c) => c[1]).sort(), ["Guiding Luminescence", "Renewed Restoration", "Restoring Grace", "Swift Mender"]);
 const rites = SKILL_ACTIONS.find((a) => a.key === "performLastRites");
 equal("B4 Guide the Last Road is a variant of Perform Last Rites: 1 minute, 1 month / 7 days / 24 hours", [rites.variants[0].feat, rites.variants[0].apCost, /1 month/.test(rites.variants[0].outcomes.critical), /7 days/.test(rites.variants[0].outcomes.success), /24 hours/.test(rites.variants[0].outcomes.partial)], ["Guide the Last Road", "1 minute", true, true, true]);
 const signs = SKILL_ACTIONS.find((a) => a.key === "readTheSigns");
 equal("B5 Waywarden is a variant of Read the Signs on Success and better", [signs.variants[0].feat, Object.keys(signs.variants[0].outcomes).sort()], ["Waywarden", ["critical", "heroic", "success"]]);
-ok("B6 the loader listens to the initiative hook and requires 3.630.0", /Hooks\.on\("trgPrimeInitiativeRolled", \(\{ actor \}\) => \{ offerBattleRemembered\(actor\)/.test(read("scripts/pillars-of-faith.mjs")) && /REQUIRED_SYSTEM = "3\.696\.0"/.test(read("scripts/pillars-of-faith.mjs")));
+ok("B6 the loader listens to the initiative hook and requires 3.630.0", /Hooks\.on\("trgPrimeInitiativeRolled", \(\{ actor \}\) => \{ offerBattleRemembered\(actor\)/.test(read("scripts/pillars-of-faith.mjs")) && /REQUIRED_SYSTEM = "3\.707\.2"/.test(read("scripts/pillars-of-faith.mjs")));
 
 /* C. Uses and workflow */
 const fa = read("module/feat-automations.mjs");
