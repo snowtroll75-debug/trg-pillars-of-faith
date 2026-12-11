@@ -2,7 +2,7 @@
 /**
  * build-zip — the shippable module: module.json, scripts/, module/,
  * packs/ (compiled), packs-source/ (reviewable), tools/ (the harness),
- * README. Never node_modules. Output: ../trg-pillars-of-faith-<version>.zip
+ * README. Never node_modules, nor .git (0.13.4: the zip had carried the repository's history). Output: ../trg-pillars-of-faith-<version>.zip
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -17,5 +17,5 @@ for (const required of ["module.json", "scripts/pillars-of-faith.mjs", "module/r
   if (!fs.existsSync(path.join(ROOT, required))) throw new Error(`build-zip: ${required} is missing`);
 }
 fs.rmSync(out, { force: true });
-execFileSync("zip", ["-qr", out, path.basename(ROOT), "-x", `${path.basename(ROOT)}/node_modules/*`, `${path.basename(ROOT)}/node_modules`, "*/.DS_Store", "*/packs/*/LOCK"], { cwd: path.dirname(ROOT) });
+execFileSync("zip", ["-qr", out, path.basename(ROOT), "-x", `${path.basename(ROOT)}/node_modules/*`, `${path.basename(ROOT)}/node_modules`, `${path.basename(ROOT)}/.git/*`, `${path.basename(ROOT)}/.git`, "*/.DS_Store", "*/packs/*/LOCK"], { cwd: path.dirname(ROOT) });
 console.log(`build-zip: ${out} (${(fs.statSync(out).size / 1024).toFixed(0)} KB)`);
