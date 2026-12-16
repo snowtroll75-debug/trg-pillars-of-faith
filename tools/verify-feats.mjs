@@ -296,7 +296,8 @@ if (haveSystem) {
   const read = (rel) => fs.readFileSync(path.join(SYSTEM_ROOT, rel), "utf8");
   ok("C system: version is at least 3.571.0", Number(JSON.parse(read("system.json")).version.split(".")[1]) >= 571);
   ok("C system: registerFeatAccess exists and is on the API", /export function registerFeatAccess\(kind, ownerName, featNames/.test(read("module/module-api.mjs")) && /registerFeatAccess:/.test(read("module/module-api-workflow.mjs")));
-  ok("C system: the racial-feat and class-feat pickers consult registered access", (read("module/picker-filters.mjs").match(/hasRegisteredFeatAccess\("(race|class)"/g) ?? []).length === 2);
+  // Re-scoped at core 3.721.60, which added a third call (a registered class access also passes the class-feat source gate).
+  ok("C system: the racial-feat and class-feat pickers consult registered access", ["race", "class"].every((k) => read("module/picker-filters.mjs").includes(`hasRegisteredFeatAccess("${k}"`)) && (read("module/picker-filters.mjs").match(/hasRegisteredFeatAccess\("(race|class)"/g) ?? []).length >= 2);
   ok("C system: a feat grants weapons from the companions pack", /field: "grantedWeapons", pack: "companions"/.test(read("module/grants-workflow.mjs")) && /"grantedWeapons"/.test(read("template.json")));
   ok("C system: the class-skill chooser is a module helper", /useClassSkillGrant: async \(actor, item\)/.test(read("module/feats-workflow.mjs")));
   ok("C system: ally auras grant typed modifiers", /grants\.kind === "modifier"|kind === "modifier"/.test(read("module/aura-conditionals.mjs")) && /figure/.test(read("module/aura-conditionals.mjs")));
