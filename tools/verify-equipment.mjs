@@ -303,7 +303,7 @@ if (haveSystem) {
  * ------------------------------------------------------------------ */
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
-equal("D module version", manifest.version, "0.13.4");
+equal("D module version", manifest.version, "0.13.5"); // 0.13.5: re-pinned
 equal("D requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 for (const [name, ext, count] of [["pof-armour", "armour", 6], ["pof-shields", "shields", 5], ["pof-weapons", "weapons", 9], ["pof-alchemical", "alchemical", 68]] /* 0.13.0: +10 mutagens and tinctures (recovered) */) {
   ok(`D ${name} extends ${ext}, is in the folder and in PACKS`, manifest.packs.find((p) => p.name === name)?.flags[SYS].extends === ext && manifest.packFolders[0].packs.includes(name) && PACKS.find((p) => p.name === name)?.extends === ext);

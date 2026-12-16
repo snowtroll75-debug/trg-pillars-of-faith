@@ -64,7 +64,7 @@ ok("E2 Restoring Grace's Warp? line says when it is applied for you and when you
 
 /* F — the manifest */
 const manifest = JSON.parse(read("module.json"));
-equal("F1 version 0.13.4, TRG Prime 3.707.2+, verified on 3.721.42, the v0.13.4 download", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified, manifest.download.includes("/v0.13.4/")], ["0.13.4", "3.707.2", "3.721.42", true]);
+equal("F1 version 0.13.5, TRG Prime 3.707.2+, verified on 3.721.42, the v0.13.5 download", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified, manifest.download.includes("/v0.13.5/")], ["0.13.5", "3.707.2", "3.721.42", true]); // 0.13.5: re-pinned
 
 const EXPECTED_CHECKS = 35;
 equal("Z the suite ran every check it is meant to", checks + 1, EXPECTED_CHECKS);

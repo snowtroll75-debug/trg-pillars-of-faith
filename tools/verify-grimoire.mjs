@@ -266,7 +266,7 @@ ok("D a second Use replaces the pick (grantedBy on the spell)", /grantedBy\?\.so
 ok("D the automations file has no static import of the system", !/from "\.\.\/\.\.\/sys|trg-prime\/module/.test(auto));
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
-equal("D module version", manifest.version, "0.13.4");
+equal("D module version", manifest.version, "0.13.5"); // 0.13.5: re-pinned
 ok("D pof-aspects extends divine-aspects and is in the folder", manifest.packs.find((p) => p.name === "pof-aspects")?.flags[SYS].extends === "divine-aspects" && manifest.packFolders[0].packs.includes("pof-aspects"));
 ok("D packs-source/pof-aspects and pof-spells are built", fs.existsSync(path.join(ROOT, "packs-source", "pof-aspects")) && fs.readdirSync(path.join(ROOT, "packs-source", "pof-aspects")).length === 22 && fs.readdirSync(path.join(ROOT, "packs-source", "pof-spells")).length === 75); // 0.13.0: +6
 

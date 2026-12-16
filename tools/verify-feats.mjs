@@ -51,7 +51,7 @@ const { GENERAL_FEATS } = await import("./content/feats-general.mjs");
 const { FEAT_WEAPONS } = await import("./content/feats-weapons.mjs");
 const { PACKS, FEATS: FOUNDATION_FEATS, ABILITIES: RACIAL_ABILITIES, RACES, HERITAGES, BACKGROUNDS } = await import("./content/foundation.mjs");
 const { CLASSES, CLASS_ABILITIES, CLASS_GEAR } = await import("./content/classes.mjs");
-const { registerContent, ARCHETYPE_REGISTRATIONS, ARCHETYPE_CLASS_SKILL_GRANTS, FEAT_ACCESS, SKILL_SUBSTITUTIONS, DEGREE_UPGRADES, CLASS_REGISTRATIONS } = await import("../module/registration.mjs");
+const { registerContent, ARCHETYPE_REGISTRATIONS, ARCHETYPE_CLASS_SKILL_GRANTS, FEAT_ACCESS, OTHER_BOOK_FEATS, SKILL_SUBSTITUTIONS, DEGREE_UPGRADES, CLASS_REGISTRATIONS } = await import("../module/registration.mjs");
 const { FEAT_AUTOMATIONS, FEAT_PASSIVE_HINTS } = await import("../module/feat-automations.mjs");
 const { AUTOMATIONS, PASSIVE_HINTS } = await import("../module/automations.mjs");
 const { GRIMOIRE_AUTOMATIONS } = await import("../module/grimoire-automations.mjs");
@@ -238,10 +238,33 @@ if (haveSystem) {
   }
   for (const a of ARCHETYPE_ABILITIES) ok(`C ability "${a.name}" does not shadow a core ability`, !coreAbilities.has(a.name.toLowerCase()));
   ok("C the Liturgical Book is not a core gear name", !coreGear.has("liturgical book"));
+  // The sibling modules' packs-source, beside this repository or one level up (the regression harness keeps
+  // Eldritch Arts in mods/ and Echoes of Steel beside it).
+  const SIBLINGS = { "Echoes of Steel": ["trg-echoes-of-steel", "eos-feats"], "Eldritch Arts": ["trg-eldritch-arts", "ea-feats"] };
+  const siblingFeat = (book, name) => {
+    const [repo, pack] = SIBLINGS[book] ?? [];
+    for (const base of [process.env[`${repo?.replace(/-/g, "_").toUpperCase()}_ROOT`], path.resolve(ROOT, "..", repo ?? ""), path.resolve(ROOT, "..", "..", repo ?? "")].filter(Boolean)) {
+      const dir = path.join(base, "packs-source", pack);
+      if (!fs.existsSync(dir)) continue;
+      for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+        const d = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+        if (d.name === name) return d;
+      }
+    }
+    return null;
+  };
   for (const [kind, owners] of Object.entries(FEAT_ACCESS)) {
     for (const [owner, list] of Object.entries(owners)) {
       ok(`C feat access ${kind} "${owner}" is one of ours`, kind === "race" ? RACES.some((r) => r.name === owner) : owner in CLASS_REGISTRATIONS);
-      for (const name of list) ok(`C feat access ${kind} ${owner} → "${name}" is a core feat`, coreFeats.has(name.toLowerCase()));
+      // 0.13.5: a feat may be another sourcebook's (EA, ES), read from that module's packs-source; a bracketed
+      // heritage must be one of this race's.
+      for (const entry of list) {
+        const name = typeof entry === "string" ? entry : entry.name;
+        const book = OTHER_BOOK_FEATS[name];
+        if (book) ok(`C feat access ${kind} ${owner} → "${name}" is a ${book} feat of the right kind`, siblingFeat(book, name)?.system?.category === (kind === "race" ? "Racial" : "Class"), JSON.stringify(siblingFeat(book, name)?.system?.category ?? "not found"));
+        else ok(`C feat access ${kind} ${owner} → "${name}" is a core feat`, coreFeats.has(name.toLowerCase()));
+        for (const h of (typeof entry === "string" ? [] : entry.heritages)) ok(`C feat access ${owner} → "${name}" (${h}): ${h} is a ${owner} heritage`, HERITAGES.some((x) => x.name === h && x.system?.sourceRace === owner));
+      }
     }
   }
 
@@ -295,7 +318,12 @@ equal("D registers the thirteen archetypes, and the expansion's two", of("regist
 equal("D five archetypes open a class list at a tier", Object.entries(ARCHETYPE_REGISTRATIONS).filter(([, s]) => s.classGrants.length).map(([n, s]) => [n, s.classGrants[0], s.tierGrants[0]]), [["Inquisitor", "Grimward", "Expert"], ["Lifebearer", "Healer", "Adept"], ["Liturgist", "Archivist", "Adept"], ["Spirit Walker", "Shaman", "Adept"]]);
 equal("D registers the two class-skill grants", of("registerClassSkillGrant").map((c) => c[1].name), ["inquisitor", "lifebearer"]);
 equal("D registers nine feat-access lists", of("registerFeatAccess").length, 9);
-equal("D racial access lists", FEAT_ACCESS.race, { Rhevani: ["Self Aware", "Worldly"], Eshari: ["Innate Courage", "Ethereal Trick"], Kethrani: ["Self Aware"], Myrathi: ["Stone-Like Endurance"] });
+// RE-SCOPED AT 0.13.5: the V1.2 lists (Graham, 16 December 2026), heritages in brackets, (EA)/(ES) feats included.
+equal("D racial access lists", FEAT_ACCESS.race, { Rhevani: ["Ephemeral Echo", "Self Aware", "Worldly"], Eshari: [{ name: "Ethereal Trick", heritages: ["Velari"] }, "Innate Courage"], Kethrani: [{ name: "Eternal Scholar", heritages: ["Sapiren"] }, "Self Aware"], Myrathi: ["Rapid Regrowth", { name: "Stone-Like Endurance", heritages: ["Karuum"] }] });
+equal("D class access lists, the book's", FEAT_ACCESS.class, { Archivist: ["Bardic Lore", "Empower Familiar", "Familiar", "Versatile Familiar"], Grimward: ["Combat Awareness", "Monster Lore"], Healer: ["Conductive Healing", "Healing Channel"],
+  Folkwarden: ["Animal Companion", "Animal Soul", "Assess Tracks", "Favoured Terrain", "Trackless Step", "Wild Stride", "Primal Endurance"], Shaman: ["Animal Companion", "Animal Soul", "Ethereal Insight", "Favoured Terrain", "Primal Endurance"] });
+equal("D the heritage limits reach the core", of("registerFeatAccess").filter((c) => c[1] === "race").flatMap((c) => c[3].filter((e) => typeof e === "object").map((e) => `${c[2]}:${e.name}:${e.heritages.join("/")}`)), ["Eshari:Ethereal Trick:Velari", "Kethrani:Eternal Scholar:Sapiren", "Myrathi:Stone-Like Endurance:Karuum"]);
+equal("D the other books' feats are marked (EA, ES)", OTHER_BOOK_FEATS, { "Ephemeral Echo": "Echoes of Steel", "Rapid Regrowth": "Echoes of Steel", "Primal Endurance": "Echoes of Steel", "Eternal Scholar": "Eldritch Arts", "Ethereal Insight": "Eldritch Arts" });
 equal("D class access lists name the five classes", Object.keys(FEAT_ACCESS.class).sort(), ["Archivist", "Folkwarden", "Grimward", "Healer", "Shaman"]);
 ok("D feat access is registered only when the API offers it", /typeof api\.registerFeatAccess === "function"/.test(fs.readFileSync(path.join(ROOT, "module", "registration.mjs"), "utf8")));
 ok("D every registration carries the module id", calls.every((c) => c.at(-1) === "trg-pillars-of-faith"));
@@ -338,7 +366,7 @@ ok("D Manifest Spirit removes the manifested attack when dismissed", /manifested
 ok("D the preparation cap counts Full Satchel copies", /featCount\(actor, "Full Satchel"\)/.test(auto3));
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
-equal("D module version", manifest.version, "0.13.4");
+equal("D module version", manifest.version, "0.13.5"); // 0.13.5: re-pinned
 equal("D requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 ok("D pof-companions extends the companions pack and is in the folder", manifest.packs.find((p) => p.name === "pof-companions")?.flags[SYS].extends === "companions" && manifest.packFolders[0].packs.includes("pof-companions"));
 equal("D pof-feats holds the twelve background feats, the four families and Chapter 9's 62 Unliving feats (0.9.0)", PACKS.find((p) => p.name === "pof-feats").docs.length, 12 + 93 + 13 + 48 + 13 + 7 + 55 + 50); // 0.13.0: the V1.2 expansion's 50 feats (recovered)

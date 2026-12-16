@@ -218,7 +218,7 @@ ok("F4 the Uses are the module's own", typeof UNLIVING_AUTOMATIONS["Carrion Feas
 /* ================================================================== */
 
 const manifest = JSON.parse(read("module.json"));
-equal("G1 module version", manifest.version, "0.13.4");
+equal("G1 module version", manifest.version, "0.13.5"); // 0.13.5: re-pinned
 equal("G2 requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 ok("G3 pof-afflictions extends afflictions", manifest.packs.some((p) => p.name === "pof-afflictions" && p.flags?.["trg-prime"]?.extends === "afflictions"));
 ok("G4 the loader requires 3.707.2", /REQUIRED_SYSTEM = "3\.707\.2"/.test(read("scripts/pillars-of-faith.mjs")));

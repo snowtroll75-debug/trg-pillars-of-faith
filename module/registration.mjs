@@ -197,24 +197,36 @@ export const ARCHETYPE_CLASS_SKILL_GRANTS = [
  * picker gates a racial feat on `sourceRace` and a class feat on class
  * traits, which the core items name only for core races and classes;
  * `registerFeatAccess` (3.571.0) opens each list without editing the
- * core item. Ethereal Trick's Eshari access is the book's (the Velari
- * feat is player-checked); the Shaman's Animal Companion, Animal Soul
- * and Favoured Terrain are conditioned on its guide by the book text on
- * the sheet, not by the gate.
+ * core item.
+ *
+ * 0.13.5 (Graham, 16 December 2026): brought to the V1.2 text. A heritage or
+ * Growth in brackets limits the feat to it (core 3.669.0's `{ name,
+ * heritages }`): Ethereal Trick to the Velari, Eternal Scholar to the Sapiren,
+ * Stone-Like Endurance to the Karuum. Feats marked (EA) or (ES) are Eldritch
+ * Arts' and Echoes of Steel's, offered only while that module is active
+ * (OTHER_BOOK_FEATS). The Shaman's Spirit Guide conditions stay player-checked:
+ * the core's class access has no such gate; the book text says them.
  */
+/** "EA denotes Eldritch Arts. ES denotes Echoes of Steel." */
+export const OTHER_BOOK_FEATS = Object.freeze({
+  "Ephemeral Echo": "Echoes of Steel", "Rapid Regrowth": "Echoes of Steel", "Primal Endurance": "Echoes of Steel",
+  "Eternal Scholar": "Eldritch Arts", "Ethereal Insight": "Eldritch Arts"
+});
 export const FEAT_ACCESS = {
   race: {
-    Rhevani: ["Self Aware", "Worldly"],
-    Eshari: ["Innate Courage", "Ethereal Trick"],
-    Kethrani: ["Self Aware"],
-    Myrathi: ["Stone-Like Endurance"]
+    Rhevani: ["Ephemeral Echo", "Self Aware", "Worldly"],
+    Eshari: [{ name: "Ethereal Trick", heritages: ["Velari"] }, "Innate Courage"],
+    Kethrani: [{ name: "Eternal Scholar", heritages: ["Sapiren"] }, "Self Aware"],
+    Myrathi: ["Rapid Regrowth", { name: "Stone-Like Endurance", heritages: ["Karuum"] }]
   },
   class: {
     Archivist: ["Bardic Lore", "Empower Familiar", "Familiar", "Versatile Familiar"],
     Grimward: ["Combat Awareness", "Monster Lore"],
     Healer: ["Conductive Healing", "Healing Channel"],
-    Folkwarden: ["Animal Companion", "Animal Soul", "Assess Tracks", "Favoured Terrain", "Trackless Step", "Wild Stride"],
-    Shaman: ["Animal Companion", "Animal Soul", "Favoured Terrain"]
+    Folkwarden: ["Animal Companion", "Animal Soul", "Assess Tracks", "Favoured Terrain", "Trackless Step", "Wild Stride", "Primal Endurance"],
+    // "Animal Companion (Beast Spirit Guide), Animal Soul (Beast Spirit Guide), Ethereal Insight (Veil Spirit Guide, EA),
+    // Favoured Terrain (Land Spirit Guide), Primal Endurance (Beast or Land Spirit Guide, ES)": the guides player-checked.
+    Shaman: ["Animal Companion", "Animal Soul", "Ethereal Insight", "Favoured Terrain", "Primal Endurance"]
   }
 };
 
@@ -246,7 +258,7 @@ export function registerContent(api, moduleId) {
   for (const entry of ARCHETYPE_CLASS_SKILL_GRANTS) api.registerClassSkillGrant(entry, moduleId);
   if (typeof api.registerFeatAccess === "function") {
     for (const [kind, owners] of Object.entries(FEAT_ACCESS)) {
-      for (const [owner, feats] of Object.entries(owners)) api.registerFeatAccess(kind, owner, feats, moduleId);
+      for (const [owner, feats] of Object.entries(owners)) api.registerFeatAccess(kind, owner, feats.map((f) => (typeof f === "string" ? f : { name: f.name, heritages: [...f.heritages] })), moduleId);
     }
   }
   for (const [name, entry] of Object.entries({ ...AUTOMATIONS, ...CLASS_AUTOMATIONS, ...FEAT_AUTOMATIONS, ...GRIMOIRE_AUTOMATIONS })) api.registerFeatAutomation(name, entry, moduleId);

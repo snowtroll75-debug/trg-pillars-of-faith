@@ -2,6 +2,14 @@
 
 The full notes for each release are in `release-notes-<version>.md` beside this file. This file is the running record.
 
+## 0.13.5 — 16 December 2026 — Chapter 5's existing feats brought to V1.2
+
+- **Existing racial and class feats** now follow V1.2's lists (Graham, 16 December 2026).
+  - Added: Ephemeral Echo for the Rhevani, Eternal Scholar for the Kethrani (Sapiren only), Rapid Regrowth for the Myrathi, Primal Endurance for the Folkwarden and the Shaman, and Ethereal Insight for the Shaman.
+  - Limited to a heritage: Ethereal Trick (Velari) and Stone-Like Endurance (Karuum).
+  - Feats marked (EA) or (ES) are offered only while Eldritch Arts or Echoes of Steel is active. The Shaman's Spirit Guide conditions stay player-checked.
+- See `release-notes-0.13.5.md`.
+
 ## 0.13.4 — 11 December 2026 — the source restored, on TRG Prime 3.721.42
 
 - **Source restored.** 0.13.0–0.13.3 were never pushed, and their source tree was lost; only the installed 0.13.3 package survived. This release rebuilds the full source from it on top of 0.12.6. The 68 documents of the V1.2 expansion are kept as recovered JSON (`tools/content/recovered-0.13/`), laid into the packs by `tools/content/recovered.mjs`; 0.13.3's Spellbook change is back in the builders. The rebuilt packs match the installed 0.13.3 packs document for document, apart from Foundry V14's own migration of those installed packs.
