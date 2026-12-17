@@ -120,7 +120,7 @@ equal("A Silvermould is a silver material oil like Silversheen", consumables["Si
 equal("A Dragon's Breath Reed is a 1d6 fire strike rider, once, spent on a hit (0.7.0)", consumables["Dragon's Breath Reed"].flags[SYS].consumable.effect.effects[0], { kind: "strikeRider", label: "Dragon's Breath Reed", dice: "1d6", damageType: "fire", scope: "any", once: true, spendOn: "hit" });
 equal("A the healing herbs heal the printed dice", ["Black Sap", "Heartvine", "King's Blood", "Lifeblossom", "Godsblood Moss"].map((n) => consumables[n].flags[SYS].consumable.effect.effects.find((e) => e.kind === "heal")?.formula), ["1d6", "2d6+2", "2d6+6", "4d6+8", "6d6+15"]);
 equal("A the resistance herbs name their type", ["Emberleaf", "Frostmint", "Greysap", "Storm Orchid", "Ophidian Flower"].map((n) => consumables[n].flags[SYS].consumable.effect.effects.find((e) => e.kind === "defence")?.value), ["fire", "cold", "acid", "electricity", "poison"]);
-equal("A Heart of Ash is fire immunity for 10 minutes", [consumables["Heart of Ash"].flags[SYS].consumable.effect.duration, consumables["Heart of Ash"].flags[SYS].consumable.effect.effects[0].field], ["10 minutes", "immunity"]);
+equal("A Heart of Ash is fire immunity for 10 minutes", [consumables["Heart of Ash"].flags[SYS].consumable.effect.duration, consumables["Heart of Ash"].flags[SYS].consumable.effect.effects[0].field, consumables["Heart of Ash"].flags[SYS].consumable.effect.effects[0].value], ["10 minutes", "immunity", "fire"]);
 equal("A the save herbs land on the save slots", ["Ironbloom", "Nightspire", "Thunderleaf"].map((n) => consumables[n].flags[SYS].consumable.effect.effects[0].slot), ["fortitude", "will", "reflex"]);
 equal("A Crystal Bark DR 1, Kingshield Moss DR 2 and DB 1, Swiftfern +5 Speed, Mindlace +1 Spellcraft", [["Crystal Bark"], ["Kingshield Moss"], ["Swiftfern"], ["Mindlace"]].map(([n]) => consumables[n].flags[SYS].consumable.effect.effects.filter((e) => e.kind === "bonus").map((e) => `${e.slot}+${e.value}`).join(",")), ["dr+1", "dr+2,defence+1", "speed+5", "spellcraft+1"]);
 equal("A the relief herbs: Deepmire Lily Fatigued 1, Root of Stone Weakened 1, Godsblood Injured 2, King's Blood 3 bleed", [["Deepmire Lily", "fatigued"], ["Root of Stone", "weakened"], ["Godsblood Moss", "injured"], ["King's Blood", "bleeding"]].map(([n, c]) => consumables[n].flags[SYS].consumable.effect.effects.find((e) => e.kind === "conditionRelief" && e.condition === c)?.amount), [1, 1, 2, 3]);
@@ -136,6 +136,10 @@ equal("A the 0.11.0 herbs carry no by-hand note", ["Rose of Thorns", "Tangleweed
 equal("A the 0.11.0 herbs' rows", ["Rose of Thorns", "Tangleweed", "Blackfire Ivy", "Emberthistle", "Soulvine", "Sunveil", "Phoenix Root", "Prism Lotus", "Worldroot Fragment", "Void Lily", "Greysap"].map(kindsOf),
   [["strikeRider"], ["strikeRider"], ["declare"], ["declare"], ["conditionRelief"], ["conditionRemove"], ["declare"], ["declare", "declare"], ["declare"], ["tempImmunity", "restore"], ["defence", "conditionRemove"]]);
 equal("A Divine Nectar: Dying to 0, all HP and PP, the six conditions and bleeding gone, a disease or poison re-save", [consumables["Divine Nectar"].flags[SYS].consumable.effect.resave, kindsOf("Divine Nectar")], ["disease|poison", ["conditionRelief", "restore", "restore", "conditionRemove", "note"]]);
+// THE SIX, BY NAME (17 December 2026; the mutation suite found the list unchecked): the printed
+// "remove the Drained, Fatigued, Frightened, Sickened, Stunned and Weakened conditions" and "stop all
+// bleeding". Drained is not a condition the sheet tracks, so its row is the note.
+equal("A Divine Nectar removes bleeding and the five tracked conditions it names", consumables["Divine Nectar"].flags[SYS].consumable.effect.effects.find((e) => e.kind === "conditionRemove")?.conditions, ["bleeding", "fatigued", "frightened", "sickened", "stunned", "weakened"]);
 equal("A Prism Lotus asks Fate or Preservation", (consumables["Prism Lotus"].flags[SYS].consumable.effect.modes ?? []).map((m) => m.key), ["fate", "preservation"]);
 equal("A Funeral Resin fills the smoke, the burner included", consumables["Funeral Resin"].flags[SYS].consumable.effect.nearby, { radius: 10, includeSelf: true, label: "creature in the smoke" });
 
@@ -313,7 +317,7 @@ ok("D the twelve tools ride in pof-gear", PACKS.find((p) => p.name === "pof-gear
 ok("D the loader requires 3.707.2", /REQUIRED_SYSTEM = "3\.707\.2"/.test(fs.readFileSync(path.join(ROOT, "scripts", "pillars-of-faith.mjs"), "utf8")));
 
 /* ------------------------------------------------------------------ */
-const EXPECTED_CHECKS = 1349;
+const EXPECTED_CHECKS = 1350; // +1: Divine Nectar's conditions by name (17 December 2026)
 if (EXPECTED_CHECKS) equal("Z the suite ran every check it is meant to", checks + 1, EXPECTED_CHECKS);
 if (failures.length) { console.log(`verify-equipment: ${checks} checks — ${failures.length} FAILED\n`); for (const f of failures) console.log(`  ✗ ${f}`); process.exitCode = 1; }
 else console.log(`verify-equipment: ${checks} checks — all green.`);
