@@ -180,6 +180,13 @@ ok("B every class ability has a description from the book", abilities.every((a) 
 ok("B Focus abilities track one use", abilities.filter((a) => /\bFocus\b/.test(a.system.traits)).every((a) => a.system.usesPerDay === "1" && a.system.usesValue === 1));
 equal("B five Focus abilities: Recite, Healer's Touch, Lifeline, Manifest Spirit, Spirit Intercession", abilities.filter((a) => /\bFocus\b/.test(a.system.traits)).map((a) => a.name), ["Recite from the Text", "Healer's Touch", "Lifeline", "Manifest Spirit", "Spirit Intercession"]);
 ok("B the Grimward's Deific Aspect is named apart from the Cleric's", abilityByName["Deific Aspect (Grimward)"] && !abilityByName["Deific Aspect"]);
+// MEMORY OF THE LAND'S +2, AS PRINTED (17 December 2026; the mutation suite found it unchecked):
+// "You gain a +2-class bonus to Nature and Survival checks involving the terrain".
+{
+  const classText = fs.readFileSync(path.join(ROOT, "tools", "content", "class-text.json"), "utf8");
+  const memory = abilities.flatMap((a) => [...(a.flags?.["trg-prime"]?.conditionals ?? []), ...(a.effects ?? []).flatMap((e) => e.flags?.["trg-prime"]?.conditionals ?? [])]).find((c) => c.label === "Memory of the Land");
+  ok("B Memory of the Land is the printed +2 class bonus to Nature and Survival", memory?.value === 2 && memory?.type === "class" && /Memory of the Land: You gain a \+2-class bonus to Nature and Survival/.test(classText), JSON.stringify(memory));
+}
 ok("B the Veil Spirit derives Spirit Sense at a fixed 30 feet", abilityByName["Veil Spirit"].flags["trg-prime"].creatureAbility.derives.sense.fixedFeet === 30);
 ok("B the prayer book is a spellbook container gear item", CLASS_GEAR.length === 1 && CLASS_GEAR[0].type === "gear" && CLASS_GEAR[0].system.spellbookContainer === true && CLASS_GEAR[0].name === "Prayer Book");
 ok("B the prayer book's name is not also a class ability's (the grant dedupe is by name)", !abilityByName[CLASS_GEAR[0].name]);
@@ -334,7 +341,7 @@ equal("D requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compati
 ok("D pof-classes extends classes; pof-gear extends gear", manifest.packs.find((p) => p.name === "pof-classes")?.flags["trg-prime"].extends === "classes" && manifest.packs.find((p) => p.name === "pof-gear")?.flags["trg-prime"].extends === "gear");
 
 /* ------------------------------------------------------------------ */
-const EXPECTED_CHECKS = 897;
+const EXPECTED_CHECKS = 898; // +1: Memory of the Land as printed (17 December 2026)
 if (EXPECTED_CHECKS) equal("Z the suite ran every check it is meant to", checks + 1, EXPECTED_CHECKS);
 
 if (failures.length) {
