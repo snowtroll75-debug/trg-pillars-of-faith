@@ -228,6 +228,19 @@ equal("G7 the Soulguard Talisman is a worn save reroll, destroyed by use", decl.
 const spores = MAGIC_CONSUMABLES.find((i) => /Memory Spores/.test(i.name));
 ok("G8 Memory Spores: a one-shot advantage on Recall Knowledge for 10 minutes", cons.consumableEffectRef(spores).duration === "10 minutes" && cons.consumableEffectRef(spores).effects.some((e) => e.kind === "conditional" && e.grants.some((g) => g.kind === "advantage" && g.oneShot && g.when.actions.includes("recallKnowledge"))));
 
+/* I. The rune declarations' printed numbers (17 December 2026: the mutation
+ *    suite found nothing pinned them). Each against the chapter's own line. */
+const runeDecl = (key) => RUNES.find((r) => r.key === key)?.declares ?? {};
+const runeLines = (group, name) => (TEXT[group]?.[name]?.lines ?? []).join(" ");
+equal("I1 Intercession: a reroll for an ally within 10 feet who fails against Fear, possession or a Soul effect, 1/day", [runeDecl("intercession").saveReroll?.radius, runeDecl("intercession").saveReroll?.ally, runeDecl("intercession").saveReroll?.traits, runeDecl("intercession").saveReroll?.frequency], [10, true, ["fear", "possession", "soul"], "daily"]);
+equal("I2 Martyr's Aegis: an ally within 10 feet, once a minute", [runeDecl("martyrsAegis").damageShare?.radius, runeDecl("martyrsAegis").damageShare?.frequency], [10, "1/minute"]);
+const soulWardText = runeLines("armourRunes", "SOUL WARD");
+equal("I3 Soul Ward: Soul Drain reduced by 5, by 10 with Potency III, as printed", [runeDecl("soulWard").soulDrainReduce?.amount, runeDecl("soulWard").soulDrainReduce?.potencyIII, /reduced?[^.]*by 5\b/i.test(soulWardText) && /by 10 instead/i.test(soulWardText)], [5, 10, true]);
+const vigilText = runeLines("armourRunes", "LAST VIGIL");
+equal("I4 Last Vigil: Fatigued or Sickened; at 4 PP Dazed or Weakened; at 6 PP Injured, as printed", [runeDecl("lastVigil").onHealed?.steps?.map((s) => [s.minPP, s.conditions]), /at least 4 PP/.test(vigilText) && /6 PP Injured/.test(vigilText)], [[[0, ["fatigued", "sickened"]], [4, ["dazed", "weakened"]], [6, ["injured"]]], true]);
+equal("I5 Soulchain: a Will save, once a round", [runeDecl("soulchain").afterStrike?.save, runeDecl("soulchain").afterStrike?.oncePerRound], ["will", true]);
+equal("I6 Hands of Mercy's Steady Gift: once a day", heal.itemHealingRiders([investedGloves]).map((r) => r.frequency ?? r.spec?.frequency ?? null), ["daily"]);
+
 /* H. The requirement and the loader */
 equal("H1 module version", manifest.version, "0.13.5"); // 0.13.5: re-pinned
 equal("H2 requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
@@ -235,7 +248,7 @@ ok("H3 the loader requires 3.707.2 and registration hands the runes over", /REQU
 ok("H4 the system is at least 3.626.0", Number(JSON.parse(fs.readFileSync(path.join(SYSTEM_ROOT, "system.json"), "utf8")).version.split(".")[1]) >= 626);
 
 api.resetModuleRegistry();
-const EXPECTED_CHECKS = 592;
+const EXPECTED_CHECKS = 598; // 592 + I1–I6 (17 December 2026)
 if (EXPECTED_CHECKS) equal("Z the suite ran every check it is meant to", checks + 1, EXPECTED_CHECKS);
 if (failures.length) { console.log(`verify-magic-items: ${checks} checks — ${failures.length} FAILED\n`); for (const f of failures) console.log(`  ✗ ${f}`); process.exitCode = 1; }
 else console.log(`verify-magic-items: ${checks} checks — all green.`);
