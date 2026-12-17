@@ -164,8 +164,8 @@ for (const name of ["Ancestral Communion", "Past-Life Echo", "Warding Word"]) {
   ok(`A ${name} is a one-use Focus ability`, a && a.system.usesPerDay === "1" && /\bFocus\b/.test(a.system.traits));
   equal(`A ${name} arrives with its use available`, a?.system.usesValue, 1);
 }
-equal("A Soul Warden is +1 race on Soul saves (auto) and offered otherwise", JSON.stringify(abilities["Soul Warden"].flags["trg-prime"].conditionals.map((c) => [c.value, c.type, c.auto])), "[[1,\"race\",true],[1,\"race\",false]]");
-equal("A Fungal Physiology is +2 vs disease and poison", JSON.stringify(abilities["Fungal Physiology"].flags["trg-prime"].conditionals[0].when.traits), '["disease","poison"]');
+equal("A Soul Warden is +1 race on Soul saves (auto) and offered otherwise", JSON.stringify(abilities["Soul Warden"].flags["trg-prime"].conditionals.map((c) => [c.value, c.type, c.auto, c.auto ? c.when?.traits : null])), "[[1,\"race\",true,[\"soul\"]],[1,\"race\",false,null]]");
+equal("A Fungal Physiology is +2 vs disease and poison", JSON.stringify([abilities["Fungal Physiology"].flags["trg-prime"].conditionals[0].when.traits, abilities["Fungal Physiology"].flags["trg-prime"].conditionals.map((c) => c.value)]), '[["disease","poison"],[2,2]]');
 ok("A Spirit Sense derives a tertiary sense at full range (not special)", abilities["Spirit Sense"].flags["trg-prime"].creatureAbility.derives.sense.category === "tertiary" && !abilities["Spirit Sense"].flags["trg-prime"].creatureAbility.derives.sense.special);
 equal("A Velari's Spirit Sense is fixed at 60 feet", abilities["Spirit Sense (Velari)"].flags["trg-prime"].creatureAbility.derives.sense.fixedFeet, 60);
 
