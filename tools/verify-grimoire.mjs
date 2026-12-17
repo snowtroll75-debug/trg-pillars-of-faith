@@ -177,6 +177,10 @@ equal("B 0.7.0 — Saintly Intercession is a save-reroll row with the three warp
 equal("B 0.7.0 — Writ of Restraint's Slowed rows save out each turn; Bloom of Renewal and Share Burden offer their relief; Sporeglow is a light step", [spells["Writ of Restraint"].system.effects.filter((e) => e.kind === "condition").map((e) => e.conditionSave?.onSuccess), spells["Bloom of Renewal"].system.effects.find((e) => e.kind === "conditionRelief")?.choices, spells["Share Burden"].system.effects.find((e) => e.kind === "conditionRelief")?.choices?.length, spells["Sporeglow"].system.effects[0].kind], [["end", "end"], ["fatigued", "sickened"], 5, "lightShift"]);
 equal("B 0.7.1 — Share Burden's caster takes the condition on (casterGains, 3.625.1); Saintly Intercession's +2 status warp is bought once", [spells["Share Burden"].system.effects.find((e) => e.kind === "conditionRelief")?.casterGains, spells["Saintly Intercession"].system.warps.map((w) => w.mods?.once ?? null)], [true, [null, null, true]]);
 equal("B Word of Censure's ladder: Frightened 1 / 2 / 3 and Dazed on a Fumble", spells["Word of Censure"].system.effects.filter((e) => e.kind === "condition").map((e) => [e.condition, e.value, e.onSave.join("+")]), [["frightened", 1, "success"], ["frightened", 2, "failure"], ["frightened", 3, "fumble+blunder"], ["dazed", 1, "fumble+blunder"]]);
+// EVERY HEALING ROW'S DICE ARE PRINTED (17 December 2026; the mutation suite found Bloom of
+// Renewal's 3d8 unchecked): each heal row's formula appears in its spell's own text.
+const healRows = Object.values(spells).flatMap((sp) => (sp.system?.effects ?? []).filter((e) => e.kind === "heal").map((e) => [sp.name, e.formula, String(sp.system?.description ?? "").includes(e.formula)]));
+ok("B every healing row's dice are the ones its text prints", healRows.length >= 3 && healRows.every(([, , printed]) => printed), JSON.stringify(healRows.filter(([, , p]) => !p)));
 equal("B Binding Cord's Failure slows every speed", spells["Binding Cord"].system.effects.find((e) => e.value === -10).slot, "allSpeeds");
 equal("B Exemplar's Grace chooses a save or a ranked skill at the cast", spells["Exemplar's Grace"].system.effects[0].chooseFrom, "savesOrRankedSkills");
 equal("B Sacred Toll (0.1.0) still ships beside the Grimoire, the two borrowed spells and Wail of the Departed (0.9.0)", PACKS.find((p) => p.name === "pof-spells").docs.length, FOUNDATION_SPELLS.length + 65 + 2 + 1 + 6); // 0.13.0: six specialist spells (recovered)
@@ -277,7 +281,7 @@ ok("D packs-source/pof-aspects and pof-spells are built", fs.existsSync(path.joi
 // Possessor's two warp mod keys add ten per-row and per-mod checks.
 // 2124 at 0.12.4: the three "+1 additional effect" warps carry TRG Prime
 // 3.696.0's counteractLimitBonus (one mod-key check each).
-const EXPECTED_CHECKS = 2124;
+const EXPECTED_CHECKS = 2125; // +1: every heal row's dice are printed (17 December 2026)
 if (EXPECTED_CHECKS) equal("Z the suite ran every check it is meant to", checks + 1, EXPECTED_CHECKS);
 if (failures.length) { console.log(`verify-grimoire: ${checks} checks — ${failures.length} FAILED\n`); for (const f of failures) console.log(`  ✗ ${f}`); process.exitCode = 1; }
 else console.log(`verify-grimoire: ${checks} checks — all green.`);
