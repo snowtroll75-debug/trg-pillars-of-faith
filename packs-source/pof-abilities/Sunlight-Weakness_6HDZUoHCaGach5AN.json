@@ -10,7 +10,7 @@
     "level": 0,
     "prerequisites": "An Unliving Archetype",
     "active": true,
-    "description": "<p>If this creature begins its turn in sunlight, it is injured 2 and slowed 2 for as long as it remains in the sunlight.</p>\n<p>Works automatically when the GM marks your scene Sunlit (or your token In sunlight): at the start of your turn you become injured 2 and slowed 2, lifted when the scene or token is marked out of the sun. A scene marked neither posts the reminder card, as for any creature.</p>",
+    "description": "<p>If this creature begins its turn in sunlight, it is injured 2 and slowed 2 for as long as it remains in the sunlight.</p>\n<p>Tick the In Sunlight condition (on the token or the sheet) while you are in sunlight: you become injured 2 and slowed 2, and unticking it puts back what you had before. Your Fast Healing is suppressed while it is ticked. (TRG Prime 3.721.79 and later.)</p>",
     "usesPerDay": "",
     "bonusUses": 0,
     "usesValue": 0,

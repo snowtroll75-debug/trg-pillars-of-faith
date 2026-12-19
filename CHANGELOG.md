@@ -2,6 +2,10 @@
 
 The full notes for each release are in `release-notes-<version>.md` beside this file. This file is the running record.
 
+## 0.13.6 — 19 December 2026 — Sunlight Weakness is the In Sunlight condition
+
+- **Sunlight Weakness** (the Unliving Vampire's) now says to tick TRG Prime's new **In Sunlight** condition, which applies injured 2 and slowed 2 and suppresses Fast Healing until it is unticked (Graham, 19 December 2026: the per-round sunlight card was "very busy"). The scene and token Sunlit settings it described are gone from TRG Prime 3.721.79. Text only; no rules change.
+
 ## 0.13.5 — 16 December 2026 — Chapter 5's existing feats brought to V1.2
 
 - **Existing racial and class feats** now follow V1.2's lists (Graham, 16 December 2026).

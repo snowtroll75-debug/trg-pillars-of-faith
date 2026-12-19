@@ -417,7 +417,7 @@ const fakeActor = (name, { value = 10, max = 30, owner = true, dying = false, co
   equal("E1 729 documents (661, and 0.13.0's 68), ids unique", [docs.length, new Set(ids).size], [729, 729]);
   equal("E2 Expel Possessor and Break the Evil Eye keep their ids", [byName("Expel Possessor")?._id, byName("Break the Evil Eye")?._id], ["niSzUFPtVMqpVAvc", "84YtcbNvDeYBAAUh"]);
   const manifest = JSON.parse(read("module.json"));
-  equal("E3 version 0.13.4, TRG Prime 3.707.2+, verified on 3.721.42", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified], ["0.13.5", "3.707.2", "3.721.42"]); // 0.13.5: re-pinned
+  equal("E3 version 0.13.4, TRG Prime 3.707.2+, verified on 3.721.42", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified], ["0.13.6", "3.707.2", "3.721.42"]); // 0.13.5: re-pinned
 }
 
 console.log(`verify-audit: ${checks} checks — ${failures.length ? `${failures.length} FAILED` : "all green."}`);

@@ -242,7 +242,7 @@ equal("I5 Soulchain: a Will save, once a round", [runeDecl("soulchain").afterStr
 equal("I6 Hands of Mercy's Steady Gift: once a day", heal.itemHealingRiders([investedGloves]).map((r) => r.frequency ?? r.spec?.frequency ?? null), ["daily"]);
 
 /* H. The requirement and the loader */
-equal("H1 module version", manifest.version, "0.13.5"); // 0.13.5: re-pinned
+equal("H1 module version", manifest.version, "0.13.6"); // 0.13.5: re-pinned
 equal("H2 requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 ok("H3 the loader requires 3.707.2 and registration hands the runes over", /REQUIRED_SYSTEM = "3\.707\.2"/.test(fs.readFileSync(path.join(ROOT, "scripts", "pillars-of-faith.mjs"), "utf8")) && /registerMagicItems\(api, moduleId\);/.test(fs.readFileSync(path.join(ROOT, "module", "registration.mjs"), "utf8")));
 ok("H4 the system is at least 3.626.0", Number(JSON.parse(fs.readFileSync(path.join(SYSTEM_ROOT, "system.json"), "utf8")).version.split(".")[1]) >= 626);

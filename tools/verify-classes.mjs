@@ -336,7 +336,7 @@ equal("D nineteen class automations", Object.keys(CLASS_AUTOMATIONS).length, 19)
 ok("D the automations file has no static import of the system", !/from "\.\.\/\.\.\/sys|trg-prime\/module/.test(fs.readFileSync(path.join(ROOT, "module", "class-automations.mjs"), "utf8")));
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
-equal("D module version", manifest.version, "0.13.5"); // 0.13.5: re-pinned
+equal("D module version", manifest.version, "0.13.6"); // 0.13.5: re-pinned
 equal("D requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 ok("D pof-classes extends classes; pof-gear extends gear", manifest.packs.find((p) => p.name === "pof-classes")?.flags["trg-prime"].extends === "classes" && manifest.packs.find((p) => p.name === "pof-gear")?.flags["trg-prime"].extends === "gear");
 

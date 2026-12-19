@@ -10,7 +10,7 @@
     "level": 0,
     "prerequisites": "Level 2",
     "active": true,
-    "description": "<p>ARCHETYPE UNLIVING</p>\n<p>Prerequisites Level 2</p>\n<p>Your death has become elegant, predatory and sustained by stolen blood.</p>\n<p>You walk the line between nobility and hunger, restored by the life you take from others. Your flesh knits at unnatural speed, your thirst can draw strength from the veins of the helpless, and the sun itself recoils from what you have become. You gain the Shared Unliving Base Mods, Fast Healing, Drink Blood and Sunlight Weakness.</p>\n<p>Grants Darkvision, the Shared Unliving Base Mods, Fast Healing 1 (suppressed in sunlight), Drink Blood (Use) and Sunlight Weakness (applied by the GM's Sunlit scene or token mark). One Unliving archetype per character.</p>",
+    "description": "<p>ARCHETYPE UNLIVING</p>\n<p>Prerequisites Level 2</p>\n<p>Your death has become elegant, predatory and sustained by stolen blood.</p>\n<p>You walk the line between nobility and hunger, restored by the life you take from others. Your flesh knits at unnatural speed, your thirst can draw strength from the veins of the helpless, and the sun itself recoils from what you have become. You gain the Shared Unliving Base Mods, Fast Healing, Drink Blood and Sunlight Weakness.</p>\n<p>Grants Darkvision, the Shared Unliving Base Mods, Fast Healing 1 (suppressed in sunlight), Drink Blood (Use) and Sunlight Weakness (applied by ticking the In Sunlight condition). One Unliving archetype per character.</p>",
     "usesPerDay": "",
     "bonusUses": 0,
     "usesValue": 0,

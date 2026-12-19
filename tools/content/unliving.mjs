@@ -223,7 +223,7 @@ export const UNLIVING_ABILITIES = [
   }),
   unlivingAbility({
     name: "Sunlight Weakness",
-    description: html(`${entryOf("reference", "SUNLIGHT WEAKNESS").traits}\n\nWorks automatically when the GM marks your scene Sunlit (or your token In sunlight): at the start of your turn you become injured 2 and slowed 2, lifted when the scene or token is marked out of the sun. A scene marked neither posts the reminder card, as for any creature.`),
+    description: html(`${entryOf("reference", "SUNLIGHT WEAKNESS").traits}\n\nTick the In Sunlight condition (on the token or the sheet) while you are in sunlight: you become injured 2 and slowed 2, and unticking it puts back what you had before. Your Fast Healing is suppressed while it is ticked. (TRG Prime 3.721.79 and later.)`),
     flags: { creatureAbility: { printedTraits: "", printedAction: "", printedArea: "", derives: { turnStart: { kind: "sunlight", severity: "weakness" } } } }
   }),
   unlivingAbility({
@@ -271,7 +271,7 @@ export const UNLIVING_ARCHETYPE_FEATS = [
   }),
   unlivingFeat("archetype", "UNLIVING VAMPIRE", {
     grantedAbilities: `${BASE}, Fast Healing, Drink Blood, Sunlight Weakness`,
-    sheet: "Grants Darkvision, the Shared Unliving Base Mods, Fast Healing 1 (suppressed in sunlight), Drink Blood (Use) and Sunlight Weakness (applied by the GM's Sunlit scene or token mark). One Unliving archetype per character."
+    sheet: "Grants Darkvision, the Shared Unliving Base Mods, Fast Healing 1 (suppressed in sunlight), Drink Blood (Use) and Sunlight Weakness (applied by ticking the In Sunlight condition). One Unliving archetype per character."
   }),
   unlivingFeat("archetype", "UNLIVING GHOST", {
     grantedAbilities: BASE,

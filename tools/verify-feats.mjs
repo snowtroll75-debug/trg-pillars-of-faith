@@ -367,7 +367,7 @@ ok("D Manifest Spirit removes the manifested attack when dismissed", /manifested
 ok("D the preparation cap counts Full Satchel copies", /featCount\(actor, "Full Satchel"\)/.test(auto3));
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "module.json"), "utf8"));
-equal("D module version", manifest.version, "0.13.5"); // 0.13.5: re-pinned
+equal("D module version", manifest.version, "0.13.6"); // 0.13.5: re-pinned
 equal("D requires TRG Prime 3.707.2+", manifest.relationships.systems[0].compatibility.minimum, "3.707.2");
 ok("D pof-companions extends the companions pack and is in the folder", manifest.packs.find((p) => p.name === "pof-companions")?.flags[SYS].extends === "companions" && manifest.packFolders[0].packs.includes("pof-companions"));
 equal("D pof-feats holds the twelve background feats, the four families and Chapter 9's 62 Unliving feats (0.9.0)", PACKS.find((p) => p.name === "pof-feats").docs.length, 12 + 93 + 13 + 48 + 13 + 7 + 55 + 50); // 0.13.0: the V1.2 expansion's 50 feats (recovered)

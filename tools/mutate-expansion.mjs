@@ -21,5 +21,5 @@ runMutations("mutate-expansion", "verify-expansion.mjs", [
   { name: "the snapshot overwrites an existing one", file: BL, from: "  if (actor && !snapshots.has(actor.uuid)) snapshots.set(actor.uuid, snapshot(actor));", to: "  if (actor) snapshots.set(actor.uuid, snapshot(actor));" },
   { name: "Restoring Grace's hint goes back to 'automatically warped'", file: BL, from: "applied for you when the spell has one 2-PP warp; tick it here when it has several", to: "Automatically warped by 2 PP" },
   { name: "the manifest needs an older system", file: MAN, from: '"minimum": "3.707.2"', to: '"minimum": "3.700.0"' },
-  { name: "the download names the wrong release", file: MAN, from: "/download/v0.13.5/", to: "/download/v0.13.4/" }
+  { name: "the download names the wrong release", file: MAN, from: "/download/v0.13.6/", to: "/download/v0.13.5/" }
 ]);
