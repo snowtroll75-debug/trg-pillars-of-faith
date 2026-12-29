@@ -2,6 +2,12 @@
 
 The full notes for each release are in `release-notes-<version>.md` beside this file. This file is the running record.
 
+## 0.13.8 — 29 December 2026 — class portraits
+
+- **Archivist, Folkwarden, Grimward, Healer and Shaman have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the class is picked. They were the core classes' pictures in gold.
+- Class abilities keep this book's own hue, as before.
+- A character already of one of these classes takes the portrait when the GM opens the world on TRG Prime 3.721.126, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.13.7 — 29 December 2026 — race portraits
 
 - **Eshari, Kethrani, Myrathi and Rhevani have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the race is picked. They were borrowed pictures of the core's races and a mushroom.

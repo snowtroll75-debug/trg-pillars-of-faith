@@ -1,7 +1,7 @@
 {
   "_id": "qv1pzwN5GS4yvIRK",
   "name": "Shaman",
-  "img": "modules/trg-pillars-of-faith/assets/characters/classes/druid.png",
+  "img": "modules/trg-pillars-of-faith/assets/class-portraits/shaman.png",
   "type": "class",
   "system": {
     "source": "Pillars of Faith",

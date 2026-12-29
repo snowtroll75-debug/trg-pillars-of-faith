@@ -1,7 +1,7 @@
 {
   "_id": "Q9yhQZmSfguspbre",
   "name": "Healer",
-  "img": "modules/trg-pillars-of-faith/assets/characters/classes/cleric.png",
+  "img": "modules/trg-pillars-of-faith/assets/class-portraits/healer.png",
   "type": "class",
   "system": {
     "source": "Pillars of Faith",
