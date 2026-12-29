@@ -2,6 +2,11 @@
 
 The full notes for each release are in `release-notes-<version>.md` beside this file. This file is the running record.
 
+## 0.13.7 — 29 December 2026 — race portraits
+
+- **Eshari, Kethrani, Myrathi and Rhevani have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the race is picked. They were borrowed pictures of the core's races and a mushroom.
+- A character already of one of these races takes the portrait when the GM opens the world on TRG Prime 3.721.125, or through Refresh Items on any version. A picture you chose yourself is left alone when the world opens. Nothing else in any entry changed.
+
 ## 0.13.6 — 19 December 2026 — Sunlight Weakness is the In Sunlight condition
 
 - **Sunlight Weakness** (the Unliving Vampire's) now says to tick TRG Prime's new **In Sunlight** condition, which applies injured 2 and slowed 2 and suppresses Fast Healing until it is unticked (Graham, 19 December 2026: the per-round sunlight card was "very busy"). The scene and token Sunlit settings it described are gone from TRG Prime 3.721.79. Text only; no rules change.
