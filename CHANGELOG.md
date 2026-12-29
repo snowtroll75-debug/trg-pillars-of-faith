@@ -2,6 +2,12 @@
 
 The full notes for each release are in `release-notes-<version>.md` beside this file. This file is the running record.
 
+## 0.13.11 — 29 December 2026 — heritage portraits
+
+- **The 20 heritages have their own portraits** (Graham, 29 December 2026): Arathi, Ashen, Avenor, Dornai, Karuum, Kelvan, Korath, Lumari, Lumeri, Morrai, Morrin, Nethri, Sapiren, Serel, Sevrai, Thaeli, Tharos, Vaelori, Velari and Velori. They showed other pictures of the core's.
+- **So do the Heritage feats** Vesperyn, Morrowmade, Dawn-Blooded, Dread-Blooded, Order-Blooded, Chaos-Blooded and Balance-Blooded. Every other feat keeps this book's hue.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.129, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.13.10 — 29 December 2026 — archetype portraits
 
 - **The 22 archetypes have their own portraits** (Graham, 29 December 2026), on the feat that begins each: Hedge Witch, Inquisitor, Lifebearer, Liturgist, Martyr, Oathkeeper, Prophet, Reliquarian, Sage, Spirit Walker, Undead Hunter, Undead Liege, Unliving Ghost, Unliving Ghoul, Unliving Lich, Unliving Mummy, Unliving Skeleton, Unliving Vampire, Unliving Zombie, Veil Warden, Votary and Waywarden. Undead Hunter and Undead Liege had no picture supplied and show the Inquisitor's and Eldritch Arts' Grave Pact's.

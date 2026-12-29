@@ -1,7 +1,7 @@
 {
   "_id": "dd22fA4yA9mGj0OU",
   "name": "Vesperyn",
-  "img": "modules/trg-pillars-of-faith/assets/feats/racial.png",
+  "img": "modules/trg-pillars-of-faith/assets/heritages/vesperyn.png",
   "type": "feat",
   "system": {
     "source": "Pillars of Faith",

@@ -1,7 +1,7 @@
 {
   "_id": "tCRAmS0WiX0CXRAK",
   "name": "Dread-Blooded",
-  "img": "modules/trg-pillars-of-faith/assets/feats/racial.png",
+  "img": "modules/trg-pillars-of-faith/assets/heritages/dread-blooded.png",
   "type": "feat",
   "system": {
     "source": "Pillars of Faith",
