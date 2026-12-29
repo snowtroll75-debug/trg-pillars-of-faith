@@ -1,7 +1,7 @@
 {
   "_id": "noHqDoqAmIiR9aKM",
   "name": "Unliving Vampire",
-  "img": "modules/trg-pillars-of-faith/assets/feats/archetype.png",
+  "img": "modules/trg-pillars-of-faith/assets/archetypes/unliving-vampire.png",
   "type": "feat",
   "system": {
     "source": "Pillars of Faith",

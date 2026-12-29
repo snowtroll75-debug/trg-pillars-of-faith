@@ -1,7 +1,7 @@
 {
   "_id": "OUjoGFYmcLCVynXc",
   "name": "Martyr",
-  "img": "modules/trg-pillars-of-faith/assets/feats/archetype.png",
+  "img": "modules/trg-pillars-of-faith/assets/archetypes/martyr.png",
   "type": "feat",
   "system": {
     "source": "Pillars of Faith",

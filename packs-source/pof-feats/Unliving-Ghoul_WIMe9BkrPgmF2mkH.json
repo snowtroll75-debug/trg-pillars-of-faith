@@ -1,7 +1,7 @@
 {
   "_id": "WIMe9BkrPgmF2mkH",
   "name": "Unliving Ghoul",
-  "img": "modules/trg-pillars-of-faith/assets/feats/archetype.png",
+  "img": "modules/trg-pillars-of-faith/assets/archetypes/unliving-ghoul.png",
   "type": "feat",
   "system": {
     "source": "Pillars of Faith",
