@@ -2,6 +2,11 @@
 
 The full notes for each release are in `release-notes-<version>.md` beside this file. This file is the running record.
 
+## 0.13.9 — 29 December 2026 — background portraits
+
+- **12 backgrounds have their own portraits** (Graham, 29 December 2026): Battlefield Chaplain, Doctrine Keeper, Excommunicate, Funeral Cantor, Grave Custodian, Oath Witness, Pilgrim Envoy, Reliquary Seeker, Sacred Chirurgeon, Shrine Mason, Spirit Medium and Temple Chronicler. They were the core backgrounds' pictures in gold.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.127, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.13.8 — 29 December 2026 — class portraits
 
 - **Archivist, Folkwarden, Grimward, Healer and Shaman have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the class is picked. They were the core classes' pictures in gold.
