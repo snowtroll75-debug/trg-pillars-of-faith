@@ -2,6 +2,12 @@
 
 The full notes for each release are in `release-notes-<version>.md` beside this file. This file is the running record.
 
+## 0.13.12 — 30 December 2026 — containers
+
+- **Five things now hold what the book says they hold:** the Reliquary Case (Small or Tiny items), the Waterproof Bookcase (one book, or ten scrolls: "several" is read as ten), and the Reliquary Shield, the Reliquary Shield of the First Witness and the Reliquary of the First Inscription (one Tiny item each).
+- **The Prayer Book and the Liturgical Book** say on their rows how many spells are written in them, and which.
+- These need TRG Prime 3.721.132. On an older version they are plain gear, as before. No entry in any compendium changed.
+
 ## 0.13.11 — 29 December 2026 — heritage portraits
 
 - **The 20 heritages have their own portraits** (Graham, 29 December 2026): Arathi, Ashen, Avenor, Dornai, Karuum, Kelvan, Korath, Lumari, Lumeri, Morrai, Morrin, Nethri, Sapiren, Serel, Sevrai, Thaeli, Tharos, Vaelori, Velari and Velori. They showed other pictures of the core's.

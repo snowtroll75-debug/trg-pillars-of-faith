@@ -4,6 +4,7 @@
  * Kept separate from the automations so the harness can call this with
  * a fake `api` and assert exactly what was registered, without Foundry.
  */
+import { registerContainers } from "./containers.mjs";
 import { PERIL_AUTOMATIONS } from "./haunt-automations.mjs";
 import { AUTOMATIONS, PASSIVE_HINTS, LIGHT_SOURCES } from "./automations.mjs";
 import { ITEM_LIGHT_SOURCES } from "./item-lights.mjs";
@@ -290,4 +291,6 @@ export function registerContent(api, moduleId) {
   // class feats, the Undead Hunter and Undead Liege archetypes, the two
   // Halfling feats and the Undead Hunter specialist spells. See module/expansion/.
   registerExpansion(api, moduleId);
+  // What holds things (TRG Prime 3.721.132).
+  registerContainers(api, moduleId);
 }
